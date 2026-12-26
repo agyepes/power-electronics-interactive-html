@@ -1,5 +1,5 @@
 Interactive HTML Learning Resources for Power Electronics
-Licensing and reuse - collection version 1.0.1
+Licensing and reuse - collection version 1.1
 
 Author: Alejandro Gómez Yepes
 Affiliation: Universidade de Vigo
@@ -36,10 +36,10 @@ https://creativecommons.org/licenses/by/4.0/
 The full legal terms are in LICENSE-CONTENT.txt and at:
 https://creativecommons.org/licenses/by/4.0/legalcode.en
 
-Suggested attribution for an unchanged resource:
+Suggested attribution for an adapted resource from version 1.1:
 Alejandro Gómez Yepes, Universidade de Vigo. Interactive HTML Learning
-Resources for Power Electronics, collection version 1.0.1. Educational content
-and diagrams: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Resources for Power Electronics, collection version 1.1.
+Educational content and diagrams: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 Add the laboratory title and the published source URL or DOI when available.
 For an adaptation, also identify what you changed. This is an example, not
 an additional licence condition or a mandatory citation format.
@@ -85,4 +85,5 @@ not grant third-party rights or certify ownership of external material.
 LICENSE-CONTENT.txt reproduces the official, unmodified CC BY 4.0 plain-text
 legal code. LICENSE-CODE.txt reproduces the MIT licence with the author's
 copyright notice. The copyright year in the MIT notice is not a publication
-date. The first public release date and DOI remain to be added when verified.
+date. Use CITATION.md to identify the version you used and CHANGELOG.md
+to compare the releases. The full legal texts remain unchanged.

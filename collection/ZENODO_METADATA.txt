@@ -1,105 +1,70 @@
 Interactive HTML Learning Resources for Power Electronics
-Publication metadata for collection version 1.0.1
-
-TITLE
-Interactive HTML Learning Resources for Power Electronics
+Version 1.1
 
 CREATOR
-Name: Alejandro Gómez Yepes
+Alejandro Gómez Yepes
 Given name: Alejandro
 Family name: Gómez Yepes
 Affiliation: Universidade de Vigo
 ORCID: https://orcid.org/0000-0002-1423-4276
 Affiliation ROR: https://ror.org/05rdf8595
 
-VERSION
-1.0.1
-
-RESOURCE TYPE
-Lesson (educational resource)
-
-LANGUAGES
-English; Spanish; Galician
-
-KEYWORDS
-Power electronics; interactive learning; HTML; educational resources; power semiconductor devices; control and protection; RMS; Fourier harmonics; three-phase systems; uncontrolled rectifiers; controlled rectifiers
+RESOURCE
+Type: Lesson
+Interface languages: English, Spanish, Galician
+Documentation: English
+Build date: 2026-12-26
+Collection DOI (all published versions): 10.5281/zenodo.23244290
+Website: https://agyepes.github.io/power-electronics-interactive-html/
+Source repository: https://github.com/agyepes/power-electronics-interactive-html
 
 DESCRIPTION
-Interactive HTML Learning Resources for Power Electronics is a collection of thirteen interactive HTML laboratories by Alejandro Gómez Yepes, Universidade de Vigo, for university-level learning of power electronics, instructor demonstrations, guided activities and independent study.
+Sixteen interactive HTML laboratories support university teaching, guided
+practice and independent study in power electronics. Learners can predict
+circuit behaviour, change parameters, inspect current paths and compare
+calculated values with waveforms. The course includes 257 self-assessment
+questions with feedback.
 
-Version 1.0.1 contains laboratories on power semiconductor devices; control and protection in power electronics; mean and RMS value calculation; Fourier harmonic decomposition; three-phase electrical system review; four uncontrolled rectifiers; and four controlled rectifiers. Each rectifier group includes single-phase half-wave, single-phase full-wave, three-phase half-wave and three-phase full-wave circuits.
+Five introductory labs cover power semiconductor devices, control and
+protection, mean and RMS values, Fourier harmonics and three-phase systems.
+Eight rectifier labs compare diode and thyristor circuits with single-phase
+or three-phase supplies and half-wave or full-wave operation. Three
+voltage-source inverter labs cover single-phase half bridges, single-phase
+full bridges and three-phase circuits with floating star or delta loads.
 
-The interfaces are available in English, Spanish and Galician. The HTML files contain their own interface, styling and scripts. Start from index.html to choose a laboratory; individual laboratories can also be opened directly in a modern browser with JavaScript enabled. Keep the delivered HTML filenames together to preserve the index links and links between laboratories.
+Extract the ZIP and open index.html in a browser with JavaScript enabled.
+The labs run offline. Each lab can save work locally when browser storage
+is available. Export work as TXT and, where offered, numerical data as CSV.
+Keep a copy before moving files or changing devices. See DOCUMENTATION.html
+for operating instructions, objectives and model limitations.
 
-Prerequisites are basic circuit analysis, resistor/inductor/capacitor behavior, elementary algebra and trigonometry, and sinusoidal AC signals. The three review laboratories support revision of mean/RMS values, Fourier harmonics and three-phase systems. Learners are encouraged to read the explanations and model assumptions, predict outcomes, vary parameters, compare plots and calculated values, and explain their observations. Activities, questions and export tools vary by laboratory. Twelve laboratories retain notes and assessment records only in local browser storage when it is available; the RMS/mean laboratory (03) keeps them only in the open page. Export a copy before reloading, closing, moving or replacing files. Numerical CSVs and self-assessment TXT records are separate in Fourier and the rectifier laboratories; offline and hosted browser work does not automatically transfer or synchronise.
+CHANGES FROM VERSION 1.0.1
+Version 1.1 adds three inverter labs and 63 questions. All eight rectifiers
+now offer optional freewheeling on series loads. All 16 labs can save work
+locally. Navigation, phone layouts, self-assessment and print output have
+been revised. CHANGELOG.md gives the full comparison with the previous
+release, archived at https://zenodo.org/records/23284179.
 
-Dedicated laboratories on inverters and DC/DC converters are planned for future versions. Version 1.0.1 contains the thirteen laboratories described above. Some controlled-rectifier laboratories already address inverting operation under suitable circuit conditions. The package includes a browser-readable documentation page, user guide, collection description and model limits, citation instructions, change log, exact file manifest, SHA-256 checksums and licence notices.
+KEYWORDS
+Power electronics, interactive learning, HTML, power semiconductor devices,
+control and protection, RMS, Fourier harmonics, three-phase systems, diode
+rectifiers, controlled rectifiers, inverters, pulse-width modulation,
+dead time, freewheeling diode, self-assessment
 
-Original educational content and diagrams are licensed under CC BY 4.0; original implementation code is licensed under MIT. Educational text and questions embedded in scripts remain CC BY 4.0. The licences apply to different components, not as alternatives for complete HTML files. Third-party material retains its own terms. The release package includes the full terms and scope statement.
+LICENCES AND CREDITS
+CC BY 4.0 applies to original educational content, diagrams, embedded
+questions and explanations, documentation and collection metadata. MIT
+applies to original implementation code, including JavaScript application
+logic, CSS and structural HTML. These licences cover different components.
+Student work and third-party material retain their own rights. See
+LICENSING.txt, LICENSE-CONTENT.txt, LICENSE-CODE.txt and THIRD_PARTY_NOTICES.txt.
 
-The author used ChatGPT (OpenAI) and Claude (Anthropic) as AI tools to help generate and refine the HTML resources. Their use is acknowledged in the HTML files and does not imply company collaboration or endorsement. Alejandro Gómez Yepes is the named author; Universidade de Vigo is his affiliation.
+Alejandro Gómez Yepes used ChatGPT (OpenAI) and Claude (Anthropic) to help
+generate and refine the resources. This acknowledgement implies no company
+collaboration or endorsement.
 
-LICENCES AND RIGHTS
-Creative Commons Attribution 4.0 International (CC-BY-4.0): original educational content and diagrams, including educational text and question-bank material embedded in scripts, original explanatory documentation and collection metadata.
-MIT License (MIT): original implementation code, comprising JavaScript application logic, CSS and structural HTML. Diagram-generation code is MIT; original educational visual content is CC BY 4.0.
-These licences apply to different components, not as alternative licences for complete HTML files. The grants cover only rights the author is entitled to license. Third-party material and linked references retain their own terms.
-Both licences permit commercial reuse subject to their terms. Preserve the content attribution, licence link and change notices required by CC BY 4.0, and the copyright and permission notice required by MIT. See LICENSING.txt, LICENSE-CONTENT.txt, LICENSE-CODE.txt and THIRD_PARTY_NOTICES.txt in the release package.
-The Zenodo record carries both licences with these component-specific scopes. Educational content and implementation code remain separate grants within the same files.
-
-RELEASE CONTENTS
-01 - Power Semiconductor Devices.html
-02 - Control and Protection in Power Electronics.html
-03 - RMS and Mean Value Calculation Review.html
-04 - Fourier Harmonic Decomposition.html
-05 - Three-Phase Electrical System Review.html
-06 - Uncontrolled Rectifiers - Single-Phase Half-Wave.html
-07 - Uncontrolled Rectifiers - Single-Phase Full-Wave.html
-08 - Uncontrolled Rectifiers - Three-Phase Half-Wave.html
-09 - Uncontrolled Rectifiers - Three-Phase Full-Wave.html
-10 - Controlled Rectifiers - Single-Phase Half-Wave.html
-11 - Controlled Rectifiers - Single-Phase Full-Wave.html
-12 - Controlled Rectifiers - Three-Phase Half-Wave.html
-13 - Controlled Rectifiers - Three-Phase Full-Wave.html
-index.html
-DOCUMENTATION.html
-README.md
-USER_GUIDE.md
-COLLECTION_DESCRIPTION.md
-CITATION.md
-CHANGELOG.md
-LICENSING.txt
-LICENSE-CONTENT.txt
-LICENSE-CODE.txt
-THIRD_PARTY_NOTICES.txt
-ZENODO_METADATA.txt
-MANIFEST.json
-SHA256SUMS.txt
-
-PUBLICATION FIELDS
-Collection version: 1.0.1
-Release date: 2026-10-10
-First collection release: 2026-10-07 (version 1.0 on GitHub).
-Version DOI: 10.5281/zenodo.23284179
-Concept DOI: 10.5281/zenodo.23244290
-Zenodo record URL: https://zenodo.org/records/23284179
-Public homepage URL: https://agyepes.github.io/power-electronics-interactive-html/
-Public GitHub repository: https://github.com/agyepes/power-electronics-interactive-html
-Version-specific GitHub release: https://github.com/agyepes/power-electronics-interactive-html/releases/tag/v1.0.1
-Downloadable release archive: https://github.com/agyepes/power-electronics-interactive-html/releases/download/v1.0.1/Interactive_HTML_Learning_Resources_for_Power_Electronics_v1.0.1.zip
-
-RELEASE AND ARCHIVE POLICY
-Version 1.0.1 corrects documentation and publication metadata. It retains the thirteen laboratories, educational models, question banks, application logic, saved-work keys and export schemas. The DOI was reserved for this new version of the same Zenodo collection before the package was frozen. GitHub and Zenodo distribute the identical ZIP and companion SHA-256 file.
-The original version 1.0 release was first published on 2026-10-07 and archived on Zenodo on 2026-10-08, under DOI 10.5281/zenodo.23244291. Its tag, ZIP, companion checksum and Zenodo record remain unchanged. Later additions or corrections receive another release and a new version of the same Zenodo collection; the concept DOI remains 10.5281/zenodo.23244290.
-
-OFFICIAL ZENODO FIELD GUIDANCE
-https://help.zenodo.org/docs/deposit/describe-records/titles/
-https://help.zenodo.org/docs/deposit/describe-records/creators/
-https://help.zenodo.org/docs/deposit/describe-records/resource-type/
-https://help.zenodo.org/docs/deposit/describe-records/publication-date/
-https://help.zenodo.org/docs/deposit/describe-records/licenses/
-https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/
-https://help.zenodo.org/docs/deposit/manage-versions/
-https://support.zenodo.org/help/en-gb/1-upload-deposit/97-what-is-doi-versioning
-https://developers.zenodo.org/#deposit-metadata
-
-This file documents the metadata of release 1.0.1; it is not an API payload. The authoritative archive and published metadata are at https://zenodo.org/records/23284179.
+CITATION AND FILE IDENTITY
+For the publication date and version DOI, select version 1.1 in the Zenodo
+collection. CITATION.md explains how to cite the specific release.
+MANIFEST.json lists the 31 filenames and describes the 29 payload files.
+SHA256SUMS.txt covers every file except itself, including the manifest.

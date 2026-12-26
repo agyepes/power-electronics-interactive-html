@@ -2,13 +2,13 @@
   "schema": "epyra-html-collection-manifest-1",
   "collection": {
     "title": "Interactive HTML Learning Resources for Power Electronics",
-    "version": "1.0.1",
-    "publication_status": "published",
-    "publication_date": "2026-10-10",
-    "version_doi": "10.5281/zenodo.23284179",
+    "version": "1.1",
+    "publication_status": "prepared-for-publication",
+    "publication_date": null,
+    "version_doi": null,
     "concept_doi": "10.5281/zenodo.23244290",
     "public_homepage_url": "https://agyepes.github.io/power-electronics-interactive-html/",
-    "public_record_url": "https://zenodo.org/records/23284179",
+    "public_record_url": null,
     "author": {
       "name": "Alejandro Gómez Yepes",
       "given_name": "Alejandro",
@@ -25,13 +25,14 @@
     "documentation_languages": [
       "en"
     ],
-    "public_release_url": "https://github.com/agyepes/power-electronics-interactive-html/releases/tag/v1.0.1",
+    "public_release_url": null,
     "public_repository_url": "https://github.com/agyepes/power-electronics-interactive-html",
-    "first_publication_date": "2026-10-07"
+    "build_date": "2026-12-26",
+    "publication_note": "Status and date describe the build at packaging. The Zenodo record for version 1.1 provides the publication date and version DOI. The concept DOI identifies the collection across published versions."
   },
   "package": {
-    "expected_file_count": 27,
-    "interactive_laboratory_count": 13,
+    "expected_file_count": 31,
+    "interactive_laboratory_count": 16,
     "homepage": "index.html",
     "browser_documentation": "DOCUMENTATION.html",
     "expected_filenames": [
@@ -48,11 +49,14 @@
       "11 - Controlled Rectifiers - Single-Phase Full-Wave.html",
       "12 - Controlled Rectifiers - Three-Phase Half-Wave.html",
       "13 - Controlled Rectifiers - Three-Phase Full-Wave.html",
+      "14 - Inverters - Single-Phase Half-Bridge.html",
+      "15 - Inverters - Single-Phase Full-Bridge.html",
+      "16 - Inverters - Three-Phase.html",
       "CHANGELOG.md",
       "CITATION.md",
       "COLLECTION_DESCRIPTION.md",
+      "Common_Power_Electronics_HTML_Requirements.md",
       "DOCUMENTATION.html",
-      "index.html",
       "LICENSE-CODE.txt",
       "LICENSE-CONTENT.txt",
       "LICENSING.txt",
@@ -61,8 +65,10 @@
       "SHA256SUMS.txt",
       "THIRD_PARTY_NOTICES.txt",
       "USER_GUIDE.md",
-      "ZENODO_METADATA.txt"
-    ]
+      "ZENODO_METADATA.txt",
+      "index.html"
+    ],
+    "kind": "educational release package with included authoring requirements"
   },
   "licence_scopes": {
     "CC-BY-4.0": "Original educational content, diagrams, educational strings and questions, explanatory documentation and collection metadata",
@@ -87,392 +93,533 @@
   "files": [
     {
       "name": "01 - Power Semiconductor Devices.html",
-      "bytes": 617021,
-      "sha256": "ef536bd086df295ba910b7586f673bfa3eec001ac09accad17de881d0b402789",
+      "bytes": 678153,
+      "sha256": "df1ac65ffef7f5ca8a6cedf945cd7bf8c312ef25f0d24bda833e5f5ba5610e3e",
       "role": "interactive laboratory",
       "html_provenance": {
-        "release-id": "EPYRA-20261010-01-COLLECTION-1-0-1-DOI-A76BFF4AB1D2",
-        "release-date": "2026-10-10T15:19:08.948447+00:00",
-        "parent-release-id": "EPYRA-20261006-01-CALCULATION-RECOVERY-9342F57F61FB",
-        "parent-html-sha256": "367def1a7077a608fde226f45f994cc12e94597920f52aecb68f8bf311b48251",
-        "parent-sha256": "367def1a7077a608fde226f45f994cc12e94597920f52aecb68f8bf311b48251",
-        "requirements-revision": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-id": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-sha256": "6f719e019a25f9fc77efbc7705f9d177331a6badbeae3b3c1c1db0cc80974055"
-      },
-      "laboratory_id": "semiconductors",
-      "source_filename": "01 - Power Semiconductor Devices.html",
-      "source_sha256": "367def1a7077a608fde226f45f994cc12e94597920f52aecb68f8bf311b48251",
-      "source_release_id": "EPYRA-20261006-01-CALCULATION-RECOVERY-9342F57F61FB"
+        "release-id": "EPYRA-20261226-LAB01-V1.1-D3772B309CF0",
+        "revision-id": "EPYRA-20261226-LAB01-V1.1-D3772B309CF0",
+        "release-date": "2026-12-26",
+        "build-date": "2026-12-26",
+        "content-version": "2026-12-26",
+        "requirements-id": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-revision": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-sha256": "37b07ffe810a4bcbc5c1ab735d6854d287fac2b2a1e5b24ba493fc9919e45063",
+        "collection-version": "1.1",
+        "publication-status": "prepared-for-publication"
+      }
     },
     {
       "name": "02 - Control and Protection in Power Electronics.html",
-      "bytes": 505287,
-      "sha256": "002aef513260c9e33f99fbd482ab878ca035d4c4ad9822860041a8480d76c6dc",
+      "bytes": 574530,
+      "sha256": "5abd53fe0c4c5298fceee84e26505282cdbd09af54ae4ee05bdce0998529a386",
       "role": "interactive laboratory",
       "html_provenance": {
-        "release-id": "EPYRA-20261010-02-COLLECTION-1-0-1-DOI-179990E66007",
-        "release-date": "2026-10-10T15:19:08.948447+00:00",
-        "parent-release-id": "EPYRA-20261006-02-CALCULATION-RECOVERY-ABA3703A8EDA",
-        "parent-html-sha256": "ba3fdd80baac5f12c3c641fb2d6410cd739894ef0524e4c18ac4fd51ccbd9e46",
-        "parent-sha256": "ba3fdd80baac5f12c3c641fb2d6410cd739894ef0524e4c18ac4fd51ccbd9e46",
-        "requirements-revision": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-id": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-sha256": "6f719e019a25f9fc77efbc7705f9d177331a6badbeae3b3c1c1db0cc80974055"
-      },
-      "laboratory_id": "control-protection",
-      "source_filename": "02 - Control and Protection in Power Electronics.html",
-      "source_sha256": "ba3fdd80baac5f12c3c641fb2d6410cd739894ef0524e4c18ac4fd51ccbd9e46",
-      "source_release_id": "EPYRA-20261006-02-CALCULATION-RECOVERY-ABA3703A8EDA"
+        "release-id": "EPYRA-20261226-LAB02-V1.1-BA9D06B196EB",
+        "revision-id": "EPYRA-20261226-LAB02-V1.1-BA9D06B196EB",
+        "release-date": "2026-12-26",
+        "build-date": "2026-12-26",
+        "content-version": "2026-12-26",
+        "requirements-id": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-revision": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-sha256": "37b07ffe810a4bcbc5c1ab735d6854d287fac2b2a1e5b24ba493fc9919e45063",
+        "collection-version": "1.1",
+        "publication-status": "prepared-for-publication"
+      }
     },
     {
       "name": "03 - RMS and Mean Value Calculation Review.html",
-      "bytes": 195846,
-      "sha256": "255138e984267f1c73b9818dff7a8237591b45aee0eb760bdd683e61c457adc4",
+      "bytes": 275564,
+      "sha256": "bb606d948958a8d889400a1c9cfea7d81b7aa70b041510c8c36c70d88ed4f98f",
       "role": "interactive laboratory",
       "html_provenance": {
-        "release-id": "EPYRA-20261010-03-COLLECTION-1-0-1-DOI-86DC4659A224",
-        "release-date": "2026-10-10T15:19:08.948447+00:00",
-        "parent-release-id": "EPYRA-20261006-RMS-MEAN-PUBLIC-LICENSING-35AA4EC34CAE",
-        "parent-html-sha256": "e9f4a90bae1c4390d87a24e0e19887f80bf04afb79993c2baaf257f81f8f6589",
-        "parent-sha256": "e9f4a90bae1c4390d87a24e0e19887f80bf04afb79993c2baaf257f81f8f6589",
-        "requirements-revision": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-id": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-sha256": "6f719e019a25f9fc77efbc7705f9d177331a6badbeae3b3c1c1db0cc80974055"
-      },
-      "laboratory_id": "rms-mean",
-      "source_filename": "03 - RMS and Mean Value Calculation Review.html",
-      "source_sha256": "e9f4a90bae1c4390d87a24e0e19887f80bf04afb79993c2baaf257f81f8f6589",
-      "source_release_id": "EPYRA-20261006-RMS-MEAN-PUBLIC-LICENSING-35AA4EC34CAE"
+        "release-id": "EPYRA-20261226-LAB03-V1.1-0F84875575D5",
+        "revision-id": "EPYRA-20261226-LAB03-V1.1-0F84875575D5",
+        "release-date": "2026-12-26",
+        "build-date": "2026-12-26",
+        "content-version": "2026-12-26",
+        "requirements-id": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-revision": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-sha256": "37b07ffe810a4bcbc5c1ab735d6854d287fac2b2a1e5b24ba493fc9919e45063",
+        "collection-version": "1.1",
+        "publication-status": "prepared-for-publication"
+      }
     },
     {
       "name": "04 - Fourier Harmonic Decomposition.html",
-      "bytes": 420670,
-      "sha256": "abc5516a7c8015186672ea6fbbf4829cf4d937a1d1276151062909ba73fcc604",
+      "bytes": 478789,
+      "sha256": "1c871eb8bea339f8cea795de1d36fca1aeb5934d2a9bf7f265fed06ea975946e",
       "role": "interactive laboratory",
       "html_provenance": {
-        "release-id": "EPYRA-20261010-04-COLLECTION-1-0-1-DOI-A120307F5CA4",
-        "release-date": "2026-10-10T15:19:08.948447+00:00",
-        "parent-release-id": "EPYRA-20261006-04-CALCULATION-RECOVERY-95472BC1CBD7",
-        "parent-html-sha256": "c959443ea388e86a6f83db86aec5696cb2033594e42b23c1f1dbceac7fe51b81",
-        "parent-sha256": "c959443ea388e86a6f83db86aec5696cb2033594e42b23c1f1dbceac7fe51b81",
-        "requirements-revision": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-id": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-sha256": "6f719e019a25f9fc77efbc7705f9d177331a6badbeae3b3c1c1db0cc80974055"
-      },
-      "laboratory_id": "fourier",
-      "source_filename": "04 - Fourier Harmonic Decomposition.html",
-      "source_sha256": "c959443ea388e86a6f83db86aec5696cb2033594e42b23c1f1dbceac7fe51b81",
-      "source_release_id": "EPYRA-20261006-04-CALCULATION-RECOVERY-95472BC1CBD7"
+        "release-id": "EPYRA-20261226-LAB04-V1.1-15C9C38286FA",
+        "revision-id": "EPYRA-20261226-LAB04-V1.1-15C9C38286FA",
+        "release-date": "2026-12-26",
+        "build-date": "2026-12-26",
+        "content-version": "2026-12-26",
+        "requirements-id": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-revision": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-sha256": "37b07ffe810a4bcbc5c1ab735d6854d287fac2b2a1e5b24ba493fc9919e45063",
+        "collection-version": "1.1",
+        "publication-status": "prepared-for-publication"
+      }
     },
     {
       "name": "05 - Three-Phase Electrical System Review.html",
-      "bytes": 368495,
-      "sha256": "56a22913831d1e67f8c3c2e570d32d9fc249b54bded5f82af8d7385845a41441",
+      "bytes": 435935,
+      "sha256": "6f3d6c5ee821bfe70259896d09317fb31507f85a90876ac9bf26729f48671520",
       "role": "interactive laboratory",
       "html_provenance": {
-        "release-id": "EPYRA-20261010-05-COLLECTION-1-0-1-DOI-FA75F6ED8DF3",
-        "release-date": "2026-10-10T15:19:08.948447+00:00",
-        "parent-release-id": "EPYRA-20261006-05-CALCULATION-RECOVERY-FAC2D8D27FBC",
-        "parent-html-sha256": "41bb45275af02d48e30cf7eefdc45a643743ed77942868e32a555986500847df",
-        "parent-sha256": "41bb45275af02d48e30cf7eefdc45a643743ed77942868e32a555986500847df",
-        "requirements-revision": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-id": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-sha256": "6f719e019a25f9fc77efbc7705f9d177331a6badbeae3b3c1c1db0cc80974055"
-      },
-      "laboratory_id": "three-phase-review",
-      "source_filename": "05 - Three-Phase Electrical System Review.html",
-      "source_sha256": "41bb45275af02d48e30cf7eefdc45a643743ed77942868e32a555986500847df",
-      "source_release_id": "EPYRA-20261006-05-CALCULATION-RECOVERY-FAC2D8D27FBC"
+        "release-id": "EPYRA-20261226-LAB05-V1.1-B6862B61E98F",
+        "revision-id": "EPYRA-20261226-LAB05-V1.1-B6862B61E98F",
+        "release-date": "2026-12-26",
+        "build-date": "2026-12-26",
+        "content-version": "2026-12-26",
+        "requirements-id": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-revision": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-sha256": "37b07ffe810a4bcbc5c1ab735d6854d287fac2b2a1e5b24ba493fc9919e45063",
+        "collection-version": "1.1",
+        "publication-status": "prepared-for-publication"
+      }
     },
     {
       "name": "06 - Uncontrolled Rectifiers - Single-Phase Half-Wave.html",
-      "bytes": 844221,
-      "sha256": "446171ac098932892e49418f0ffccb653e1e3788fec10cd0804f140766a35375",
+      "bytes": 949810,
+      "sha256": "995dd60a4a754022deca539b2578266ea981293e9ad7e3bd5bad46583c687b2f",
       "role": "interactive laboratory",
       "html_provenance": {
-        "release-id": "EPYRA-20261010-06-COLLECTION-1-0-1-DOI-B29DFB95D2C5",
-        "release-date": "2026-10-10T15:19:08.948447+00:00",
-        "parent-release-id": "EPYRA-20261006-06-PRINT-FLOW-13331EB2FC13",
-        "parent-html-sha256": "43bd74ab550d208748723137f9c513d6346595155e26d3ce0446f7520bf16af8",
-        "parent-sha256": "43bd74ab550d208748723137f9c513d6346595155e26d3ce0446f7520bf16af8",
-        "requirements-revision": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-id": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-sha256": "6f719e019a25f9fc77efbc7705f9d177331a6badbeae3b3c1c1db0cc80974055"
-      },
-      "laboratory_id": "rectifier",
-      "source_filename": "06 - Uncontrolled Rectifiers - Single-Phase Half-Wave.html",
-      "source_sha256": "43bd74ab550d208748723137f9c513d6346595155e26d3ce0446f7520bf16af8",
-      "source_release_id": "EPYRA-20261006-06-PRINT-FLOW-13331EB2FC13"
+        "release-id": "EPYRA-20261226-LAB06-V1.1-49BD9F8D65D2",
+        "revision-id": "EPYRA-20261226-LAB06-V1.1-49BD9F8D65D2",
+        "release-date": "2026-12-26",
+        "build-date": "2026-12-26",
+        "content-version": "2026-12-26",
+        "requirements-id": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-revision": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-sha256": "37b07ffe810a4bcbc5c1ab735d6854d287fac2b2a1e5b24ba493fc9919e45063",
+        "collection-version": "1.1",
+        "publication-status": "prepared-for-publication"
+      }
     },
     {
       "name": "07 - Uncontrolled Rectifiers - Single-Phase Full-Wave.html",
-      "bytes": 298773,
-      "sha256": "b3565c483116fe407d9c77a8a1e34e814abe8f1b8f6f393c64645993c4df5c56",
+      "bytes": 442511,
+      "sha256": "6545830c9c5cce30ad0e7ab665edabe689cc91a53f14abf2c7ccc87bea27dabc",
       "role": "interactive laboratory",
       "html_provenance": {
-        "release-id": "EPYRA-20261010-07-COLLECTION-1-0-1-DOI-DA09AFEE71EC",
-        "release-date": "2026-10-10T15:19:08.948447+00:00",
-        "parent-release-id": "EPYRA-20261006-07-PRINT-FLOW-CB941C46044C",
-        "parent-html-sha256": "2a109d5630db4abe15ca01f15ac9f27d25fe7c1c7032069f79f2ca74fdb30f3f",
-        "parent-sha256": "2a109d5630db4abe15ca01f15ac9f27d25fe7c1c7032069f79f2ca74fdb30f3f",
-        "requirements-revision": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-id": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-sha256": "6f719e019a25f9fc77efbc7705f9d177331a6badbeae3b3c1c1db0cc80974055"
-      },
-      "laboratory_id": "full-wave-rectifier",
-      "source_filename": "07 - Uncontrolled Rectifiers - Single-Phase Full-Wave.html",
-      "source_sha256": "2a109d5630db4abe15ca01f15ac9f27d25fe7c1c7032069f79f2ca74fdb30f3f",
-      "source_release_id": "EPYRA-20261006-07-PRINT-FLOW-CB941C46044C"
+        "release-id": "EPYRA-20261226-LAB07-V1.1-65192DAB18DC",
+        "revision-id": "EPYRA-20261226-LAB07-V1.1-65192DAB18DC",
+        "release-date": "2026-12-26",
+        "build-date": "2026-12-26",
+        "content-version": "2026-12-26",
+        "requirements-id": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-revision": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-sha256": "37b07ffe810a4bcbc5c1ab735d6854d287fac2b2a1e5b24ba493fc9919e45063",
+        "collection-version": "1.1",
+        "publication-status": "prepared-for-publication"
+      }
     },
     {
       "name": "08 - Uncontrolled Rectifiers - Three-Phase Half-Wave.html",
-      "bytes": 389449,
-      "sha256": "10cc49aa8220eeae83825acc5afa6030368d721c230eed73c584683d02f15b7e",
+      "bytes": 524004,
+      "sha256": "e572b807b42ef3e3e88257c15d5276d32df33a53a9b36fe2aa74a1cd62a0e8d7",
       "role": "interactive laboratory",
       "html_provenance": {
-        "release-id": "EPYRA-20261010-08-COLLECTION-1-0-1-DOI-D571E8865193",
-        "release-date": "2026-10-10T15:19:08.948447+00:00",
-        "parent-release-id": "EPYRA-20261006-08-PRINT-FLOW-EA0949513E19",
-        "parent-html-sha256": "d5fbd66a9b0f9655d2deec291abede63c852f45617e3da6b24fe06f5da05659b",
-        "parent-sha256": "d5fbd66a9b0f9655d2deec291abede63c852f45617e3da6b24fe06f5da05659b",
-        "requirements-revision": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-id": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-sha256": "6f719e019a25f9fc77efbc7705f9d177331a6badbeae3b3c1c1db0cc80974055"
-      },
-      "laboratory_id": "three-phase-half-wave-rectifier",
-      "source_filename": "08 - Uncontrolled Rectifiers - Three-Phase Half-Wave.html",
-      "source_sha256": "d5fbd66a9b0f9655d2deec291abede63c852f45617e3da6b24fe06f5da05659b",
-      "source_release_id": "EPYRA-20261006-08-PRINT-FLOW-EA0949513E19"
+        "release-id": "EPYRA-20261226-LAB08-V1.1-AB1A4C24C5F3",
+        "revision-id": "EPYRA-20261226-LAB08-V1.1-AB1A4C24C5F3",
+        "release-date": "2026-12-26",
+        "build-date": "2026-12-26",
+        "content-version": "2026-12-26",
+        "requirements-id": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-revision": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-sha256": "37b07ffe810a4bcbc5c1ab735d6854d287fac2b2a1e5b24ba493fc9919e45063",
+        "collection-version": "1.1",
+        "publication-status": "prepared-for-publication"
+      }
     },
     {
       "name": "09 - Uncontrolled Rectifiers - Three-Phase Full-Wave.html",
-      "bytes": 432564,
-      "sha256": "055ed166503b16556ce344e8428ad8da59799c99da494456f7b068394da50763",
+      "bytes": 583567,
+      "sha256": "31b89dd2700e522bb2056f84b70a88be1c6975ed6c2155bb8c50772c8ff3d45e",
       "role": "interactive laboratory",
       "html_provenance": {
-        "release-id": "EPYRA-20261010-09-COLLECTION-1-0-1-DOI-4CBFB5F556DC",
-        "release-date": "2026-10-10T15:19:08.948447+00:00",
-        "parent-release-id": "EPYRA-20261006-DIODE-THREE-BRIDGE-SOURCE-VISIBILITY-PUBLIC-B369A7397813",
-        "parent-html-sha256": "9546083b618ea95f578124e0d926cd77843ccc4cc4d22a0c9c86f2f308ec65d7",
-        "parent-sha256": "9546083b618ea95f578124e0d926cd77843ccc4cc4d22a0c9c86f2f308ec65d7",
-        "requirements-revision": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-id": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-sha256": "6f719e019a25f9fc77efbc7705f9d177331a6badbeae3b3c1c1db0cc80974055"
-      },
-      "laboratory_id": "diode-three-bridge",
-      "source_filename": "09 - Uncontrolled Rectifiers - Three-Phase Full-Wave.html",
-      "source_sha256": "9546083b618ea95f578124e0d926cd77843ccc4cc4d22a0c9c86f2f308ec65d7",
-      "source_release_id": "EPYRA-20261006-DIODE-THREE-BRIDGE-SOURCE-VISIBILITY-PUBLIC-B369A7397813"
+        "release-id": "EPYRA-20261226-LAB09-V1.1-CD9A665EF6AC",
+        "revision-id": "EPYRA-20261226-LAB09-V1.1-CD9A665EF6AC",
+        "release-date": "2026-12-26",
+        "build-date": "2026-12-26",
+        "content-version": "2026-12-26",
+        "requirements-id": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-revision": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-sha256": "37b07ffe810a4bcbc5c1ab735d6854d287fac2b2a1e5b24ba493fc9919e45063",
+        "collection-version": "1.1",
+        "publication-status": "prepared-for-publication"
+      }
     },
     {
       "name": "10 - Controlled Rectifiers - Single-Phase Half-Wave.html",
-      "bytes": 420505,
-      "sha256": "c145ede6911af9c2109fd382b52108bae9df5e6c5cc4b48ccf0e61902b18cdbe",
+      "bytes": 573968,
+      "sha256": "86579764011683e9a7ffaaaa85cdcfc3b77549c85ec06d23233b0e607d65823e",
       "role": "interactive laboratory",
       "html_provenance": {
-        "release-id": "EPYRA-20261010-10-COLLECTION-1-0-1-DOI-E3DAD3664780",
-        "release-date": "2026-10-10T15:19:08.948447+00:00",
-        "parent-release-id": "EPYRA-20261006-10-EXPANDED-LEGEND-6A8499EA21E9",
-        "parent-html-sha256": "4dc68df3165ae53e0f94b791a924b1d06566c150a26b071e6c995b5f29f6fd79",
-        "parent-sha256": "4dc68df3165ae53e0f94b791a924b1d06566c150a26b071e6c995b5f29f6fd79",
-        "requirements-revision": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-id": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-sha256": "6f719e019a25f9fc77efbc7705f9d177331a6badbeae3b3c1c1db0cc80974055"
-      },
-      "laboratory_id": "scr-half",
-      "source_filename": "10 - Controlled Rectifiers - Single-Phase Half-Wave.html",
-      "source_sha256": "4dc68df3165ae53e0f94b791a924b1d06566c150a26b071e6c995b5f29f6fd79",
-      "source_release_id": "EPYRA-20261006-10-EXPANDED-LEGEND-6A8499EA21E9"
+        "release-id": "EPYRA-20261226-LAB10-V1.1-B8CC8F45C320",
+        "revision-id": "EPYRA-20261226-LAB10-V1.1-B8CC8F45C320",
+        "release-date": "2026-12-26",
+        "build-date": "2026-12-26",
+        "content-version": "2026-12-26",
+        "requirements-id": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-revision": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-sha256": "37b07ffe810a4bcbc5c1ab735d6854d287fac2b2a1e5b24ba493fc9919e45063",
+        "collection-version": "1.1",
+        "publication-status": "prepared-for-publication"
+      }
     },
     {
       "name": "11 - Controlled Rectifiers - Single-Phase Full-Wave.html",
-      "bytes": 421627,
-      "sha256": "1ce1653fc54ac124b25eca340c2ec38986d89a5407a00f9ad4b8d1ff7dde4a68",
+      "bytes": 580499,
+      "sha256": "70a36a416c5a0cb1e122d84b537dda8b08e84efd7263abcd74120cfd6ff91a56",
       "role": "interactive laboratory",
       "html_provenance": {
-        "release-id": "EPYRA-20261010-11-COLLECTION-1-0-1-DOI-B540E2FCCA5C",
-        "release-date": "2026-10-10T15:19:08.948447+00:00",
-        "parent-release-id": "EPYRA-20261006-11-EXPANDED-LEGEND-5043C0C930EC",
-        "parent-html-sha256": "edc434543546670c4d4027dbf91d42178024690d8ba993a69178f7f9c09050fd",
-        "parent-sha256": "edc434543546670c4d4027dbf91d42178024690d8ba993a69178f7f9c09050fd",
-        "requirements-revision": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-id": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-sha256": "6f719e019a25f9fc77efbc7705f9d177331a6badbeae3b3c1c1db0cc80974055"
-      },
-      "laboratory_id": "scr-single-bridge",
-      "source_filename": "11 - Controlled Rectifiers - Single-Phase Full-Wave.html",
-      "source_sha256": "edc434543546670c4d4027dbf91d42178024690d8ba993a69178f7f9c09050fd",
-      "source_release_id": "EPYRA-20261006-11-EXPANDED-LEGEND-5043C0C930EC"
+        "release-id": "EPYRA-20261226-LAB11-V1.1-9B8B2E6CDB52",
+        "revision-id": "EPYRA-20261226-LAB11-V1.1-9B8B2E6CDB52",
+        "release-date": "2026-12-26",
+        "build-date": "2026-12-26",
+        "content-version": "2026-12-26",
+        "requirements-id": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-revision": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-sha256": "37b07ffe810a4bcbc5c1ab735d6854d287fac2b2a1e5b24ba493fc9919e45063",
+        "collection-version": "1.1",
+        "publication-status": "prepared-for-publication"
+      }
     },
     {
       "name": "12 - Controlled Rectifiers - Three-Phase Half-Wave.html",
-      "bytes": 434188,
-      "sha256": "deb8161dde0d64b3052f200dbaa912869d0c9d06c6e38490eafbc1d0ae0c0b51",
+      "bytes": 592830,
+      "sha256": "5a9568b1af98285ff6ed387872ffb251041de73a1d23a9610d40e22873ecaeec",
       "role": "interactive laboratory",
       "html_provenance": {
-        "release-id": "EPYRA-20261010-12-COLLECTION-1-0-1-DOI-6F753E734E77",
-        "release-date": "2026-10-10T15:19:08.948447+00:00",
-        "parent-release-id": "EPYRA-20261006-12-EXPANDED-LEGEND-734C6C6FF931",
-        "parent-html-sha256": "36bb137e58d1899170af05a0e39e0c9f67626ff84bba558d5fd4185561579ed0",
-        "parent-sha256": "36bb137e58d1899170af05a0e39e0c9f67626ff84bba558d5fd4185561579ed0",
-        "requirements-revision": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-id": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-sha256": "6f719e019a25f9fc77efbc7705f9d177331a6badbeae3b3c1c1db0cc80974055"
-      },
-      "laboratory_id": "scr-three-half",
-      "source_filename": "12 - Controlled Rectifiers - Three-Phase Half-Wave.html",
-      "source_sha256": "36bb137e58d1899170af05a0e39e0c9f67626ff84bba558d5fd4185561579ed0",
-      "source_release_id": "EPYRA-20261006-12-EXPANDED-LEGEND-734C6C6FF931"
+        "release-id": "EPYRA-20261226-LAB12-V1.1-7CDE27140552",
+        "revision-id": "EPYRA-20261226-LAB12-V1.1-7CDE27140552",
+        "release-date": "2026-12-26",
+        "build-date": "2026-12-26",
+        "content-version": "2026-12-26",
+        "requirements-id": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-revision": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-sha256": "37b07ffe810a4bcbc5c1ab735d6854d287fac2b2a1e5b24ba493fc9919e45063",
+        "collection-version": "1.1",
+        "publication-status": "prepared-for-publication"
+      }
     },
     {
       "name": "13 - Controlled Rectifiers - Three-Phase Full-Wave.html",
-      "bytes": 457777,
-      "sha256": "de4db595cf29c2fb03efa63b57f29d7d651b9dce37927f775060ff231dcd2f9a",
+      "bytes": 614661,
+      "sha256": "79d3857f5be781dde46913ffb4e99914440d541c207f7136078ccd68517138fd",
       "role": "interactive laboratory",
       "html_provenance": {
-        "release-id": "EPYRA-20261010-13-COLLECTION-1-0-1-DOI-AB5D2456E28D",
-        "release-date": "2026-10-10T15:19:08.948447+00:00",
-        "parent-release-id": "EPYRA-20261006-SCR-THREE-BRIDGE-SOURCE-VISIBILITY-PUBLIC-EB31951CB4D2",
-        "parent-html-sha256": "7a09e01e0622767e7a0a323db9c95bf67f8a09643080c219818a94d8a332eaa9",
-        "parent-sha256": "7a09e01e0622767e7a0a323db9c95bf67f8a09643080c219818a94d8a332eaa9",
-        "requirements-revision": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-id": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-sha256": "6f719e019a25f9fc77efbc7705f9d177331a6badbeae3b3c1c1db0cc80974055"
-      },
-      "laboratory_id": "scr-three-bridge",
-      "source_filename": "13 - Controlled Rectifiers - Three-Phase Full-Wave.html",
-      "source_sha256": "7a09e01e0622767e7a0a323db9c95bf67f8a09643080c219818a94d8a332eaa9",
-      "source_release_id": "EPYRA-20261006-SCR-THREE-BRIDGE-SOURCE-VISIBILITY-PUBLIC-EB31951CB4D2"
+        "release-id": "EPYRA-20261226-LAB13-V1.1-6EEC1A5AEFD6",
+        "revision-id": "EPYRA-20261226-LAB13-V1.1-6EEC1A5AEFD6",
+        "release-date": "2026-12-26",
+        "build-date": "2026-12-26",
+        "content-version": "2026-12-26",
+        "requirements-id": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-revision": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-sha256": "37b07ffe810a4bcbc5c1ab735d6854d287fac2b2a1e5b24ba493fc9919e45063",
+        "collection-version": "1.1",
+        "publication-status": "prepared-for-publication"
+      }
+    },
+    {
+      "name": "14 - Inverters - Single-Phase Half-Bridge.html",
+      "bytes": 486159,
+      "sha256": "22d557d54c61e708251aafdcc66d569e51298de26eb67bc8a70635b513f895dc",
+      "role": "interactive laboratory",
+      "html_provenance": {
+        "release-id": "EPYRA-20261226-LAB14-V1.1-B306B4356C1D",
+        "revision-id": "EPYRA-20261226-LAB14-V1.1-B306B4356C1D",
+        "release-date": "2026-12-26",
+        "build-date": "2026-12-26",
+        "content-version": "2026-12-26",
+        "requirements-id": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-revision": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-sha256": "37b07ffe810a4bcbc5c1ab735d6854d287fac2b2a1e5b24ba493fc9919e45063",
+        "collection-version": "1.1",
+        "publication-status": "prepared-for-publication"
+      }
+    },
+    {
+      "name": "15 - Inverters - Single-Phase Full-Bridge.html",
+      "bytes": 513797,
+      "sha256": "43eee4e59630cc4d432ae33c730cd08b9c1546f0c5c458b3d6e5d509a13560cd",
+      "role": "interactive laboratory",
+      "html_provenance": {
+        "release-id": "EPYRA-20261226-LAB15-V1.1-51B587E150AD",
+        "revision-id": "EPYRA-20261226-LAB15-V1.1-51B587E150AD",
+        "release-date": "2026-12-26",
+        "build-date": "2026-12-26",
+        "content-version": "2026-12-26",
+        "requirements-id": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-revision": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-sha256": "37b07ffe810a4bcbc5c1ab735d6854d287fac2b2a1e5b24ba493fc9919e45063",
+        "collection-version": "1.1",
+        "publication-status": "prepared-for-publication"
+      }
+    },
+    {
+      "name": "16 - Inverters - Three-Phase.html",
+      "bytes": 803194,
+      "sha256": "f4dcb273f1acc2861b1c43345ca427ce28374e6e3ea94650efa7b465d5f01a14",
+      "role": "interactive laboratory",
+      "html_provenance": {
+        "release-id": "EPYRA-20261226-LAB16-V1.1-345E60FB2BFC",
+        "revision-id": "EPYRA-20261226-LAB16-V1.1-345E60FB2BFC",
+        "release-date": "2026-12-26",
+        "build-date": "2026-12-26",
+        "content-version": "2026-12-26",
+        "requirements-id": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-revision": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-sha256": "37b07ffe810a4bcbc5c1ab735d6854d287fac2b2a1e5b24ba493fc9919e45063",
+        "collection-version": "1.1",
+        "publication-status": "prepared-for-publication"
+      }
     },
     {
       "name": "CHANGELOG.md",
-      "bytes": 5920,
-      "sha256": "fb5318b1b1bd2187346566b22eee8d0aee46f65ad418a6d4880eba37a5db47da",
-      "role": "public-release change log",
-      "source_filename": "CHANGELOG.md",
-      "source_sha256": "6cd93bdd6da823108860859b7a0a0dd4b07e615bb2a48488bb845c39eb417302"
+      "bytes": 5997,
+      "sha256": "ca7392affb50a97db77aad4e0bfbe77e0ed58de0ba7dbcc5f734f8a3b06072bd",
+      "role": "supporting documentation"
     },
     {
       "name": "CITATION.md",
-      "bytes": 5428,
-      "sha256": "fe7ca7bd5dfade28fa10794616d0a086b53847ff1422a6743f78e83da9a9b6dc",
-      "role": "citation instructions",
-      "source_filename": "CITATION.md",
-      "source_sha256": "2354f8b4a21528dfbee5fc47e7120f6ad704a3f684ea65c9a0afe74344459c4e"
+      "bytes": 3404,
+      "sha256": "da4f150eed57b23ec9a3e0496d58da97d7db3bd1032431cb9db59dbc055ac942",
+      "role": "supporting documentation"
     },
     {
       "name": "COLLECTION_DESCRIPTION.md",
-      "bytes": 15036,
-      "sha256": "1a21a40da6340632e66da00ffcb834e00976f7e476a1e4d1dca042ea33c9f003",
-      "role": "learning objectives, inventory and model limitations",
-      "source_filename": "COLLECTION_DESCRIPTION.md",
-      "source_sha256": "b35de700b5bda0ee9fcda650df66f1d05f680a67efddb1c81eeb19eef7676c16"
+      "bytes": 13774,
+      "sha256": "d3e1ebdb3fd79391d23cb168424141936d25bf7afb40e9312d351ab6c00695ba",
+      "role": "supporting documentation"
+    },
+    {
+      "name": "Common_Power_Electronics_HTML_Requirements.md",
+      "bytes": 295961,
+      "sha256": "37b07ffe810a4bcbc5c1ab735d6854d287fac2b2a1e5b24ba493fc9919e45063",
+      "role": "authoring requirements"
     },
     {
       "name": "DOCUMENTATION.html",
-      "bytes": 53605,
-      "sha256": "c19254b123e33e5a06a8de455b5fa52f312de0d9fb4e79981034ff5ce00abd36",
-      "role": "browser-readable collection documentation",
+      "bytes": 63479,
+      "sha256": "17671c40d42f49b0d6faed912367d059472006994edbb5881b8c744ea5502c91",
+      "role": "browser documentation",
       "html_provenance": {
-        "release-id": "EPYRA-20261010-DOCUMENTATION-1-0-1-DOI-7CC646688477",
-        "release-date": "2026-10-10T15:19:08.948447+00:00",
-        "parent-html-sha256": "02f6e2201bbb2487bda7b4a2a5d9e2c50eea363d560ab92daefc42d02479ca72",
-        "requirements-revision": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-id": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-sha256": "6f719e019a25f9fc77efbc7705f9d177331a6badbeae3b3c1c1db0cc80974055"
-      },
-      "source_filename": "DOCUMENTATION.html",
-      "source_sha256": "02f6e2201bbb2487bda7b4a2a5d9e2c50eea363d560ab92daefc42d02479ca72",
-      "source_release_id": null
-    },
-    {
-      "name": "index.html",
-      "bytes": 47257,
-      "sha256": "3e102de308333e6ab6099811ed1d62b4b970f8ae9c9f0836ab9ac7c256bc4225",
-      "role": "laboratory homepage",
-      "html_provenance": {
-        "release-id": "EPYRA-20261010-INDEX-COLLECTION-1-0-1-DOI-9ACC73FF3E8E",
-        "release-date": "2026-10-10T15:19:08.948447+00:00",
-        "parent-release-id": "EPYRA-20261007-SUITE-INDEX-GITHUB-PUBLICATION-3633615AFA0B",
-        "parent-html-sha256": "6cc51c863dc38256e4eb00b66e2ea05f4636c36d32f7be6529f5f071155105c4",
-        "parent-sha256": "6cc51c863dc38256e4eb00b66e2ea05f4636c36d32f7be6529f5f071155105c4",
-        "requirements-revision": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-id": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-        "requirements-sha256": "6f719e019a25f9fc77efbc7705f9d177331a6badbeae3b3c1c1db0cc80974055"
-      },
-      "laboratory_id": "suite-index",
-      "source_filename": "index.html",
-      "source_sha256": "6cc51c863dc38256e4eb00b66e2ea05f4636c36d32f7be6529f5f071155105c4",
-      "source_release_id": "EPYRA-20261007-SUITE-INDEX-GITHUB-PUBLICATION-3633615AFA0B"
+        "release-id": "EPYRA-20261226-DOCUMENTATION-V1.1-2E88393EE338",
+        "revision-id": "EPYRA-20261226-DOCUMENTATION-V1.1-2E88393EE338",
+        "release-date": "2026-12-26",
+        "build-date": "2026-12-26",
+        "content-version": "2026-12-26",
+        "requirements-id": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-revision": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-sha256": "37b07ffe810a4bcbc5c1ab735d6854d287fac2b2a1e5b24ba493fc9919e45063",
+        "collection-version": "1.1",
+        "publication-status": "prepared-for-publication"
+      }
     },
     {
       "name": "LICENSE-CODE.txt",
       "bytes": 1079,
       "sha256": "b0917077a56b36e3b08eed1e0b195e38d03b15d7b04d2e1298b9e343888ff7f6",
-      "role": "complete code licence",
-      "source_filename": "LICENSE-CODE.txt",
-      "source_sha256": "b0917077a56b36e3b08eed1e0b195e38d03b15d7b04d2e1298b9e343888ff7f6"
+      "role": "supporting documentation"
     },
     {
       "name": "LICENSE-CONTENT.txt",
       "bytes": 18657,
       "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
-      "role": "complete content licence",
-      "source_filename": "LICENSE-CONTENT.txt",
-      "source_sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      "role": "supporting documentation"
     },
     {
       "name": "LICENSING.txt",
-      "bytes": 4342,
-      "sha256": "e8b79d655bf364634de596093558251a1105c3a946346041412413f557ec860c",
-      "role": "licence scope and reuse notices",
-      "source_filename": "LICENSING.txt",
-      "source_sha256": "ec4046fc33f51d2a7ef13392f388a4e475b1f9b33d7c1d878adc96f92c399c83"
+      "bytes": 4323,
+      "sha256": "50787b181f4a4159170ff5126787a95cc3b50f3e7f3fdfe8110930dcfb83cf26",
+      "role": "supporting documentation"
     },
     {
       "name": "README.md",
-      "bytes": 12677,
-      "sha256": "2a7c8c5295025d666933dd7764b019e94b2a6b8d5a010437d1eead26da9c3ad3",
-      "role": "collection overview and checksum instructions",
-      "source_filename": "README.md",
-      "source_sha256": "1630f1af4549f036223ba8598f6cac02f48e88dcf3bcd8338cbeaa456b69cee2"
+      "bytes": 11087,
+      "sha256": "5cd569cf2d683a02e94a2c6d56c5a7f4e97fa207a91f8da72e27448d8bb5442a",
+      "role": "supporting documentation"
     },
     {
       "name": "THIRD_PARTY_NOTICES.txt",
-      "bytes": 4832,
-      "sha256": "6fee8015c5f51f4b71783578d6151a5ff34e9d22f08ccc9649ae27f17736075c",
-      "role": "third-party reference and rights notices",
-      "source_filename": "THIRD_PARTY_NOTICES.txt",
-      "source_sha256": "38da921a58dee132c9983bc1f6194f949e9a713cdace9065e9d02b38c6b16470"
+      "bytes": 6372,
+      "sha256": "51bab58720ad9982a88472147de519343ed6d885c6f08745b70dcb5bd3df82c7",
+      "role": "supporting documentation"
     },
     {
       "name": "USER_GUIDE.md",
-      "bytes": 13267,
-      "sha256": "48d5acebf52fd87d1eb34dc6dbf2136d4082f36bbdb7e7557dd697015d374a7d",
-      "role": "user guide",
-      "source_filename": "USER_GUIDE.md",
-      "source_sha256": "283008d125da16b5e26759f4a9aa958ac3eaa1220bf5bcf2e8d46306edf9f934"
+      "bytes": 13873,
+      "sha256": "c5c76c8c0b76a81a6d73efaf7cf4207291eecb520856570f0c36cb8ff4353e13",
+      "role": "supporting documentation"
     },
     {
       "name": "ZENODO_METADATA.txt",
-      "bytes": 8362,
-      "sha256": "f85a5aefe9e2ed2d6360e7dd37e95ddb1ab2bb965a942239233b3f91b2ec2f34",
-      "role": "local Zenodo metadata preparation",
-      "source_filename": "ZENODO_METADATA.txt",
-      "source_sha256": "f90b09b8f1e3eea409d524e2fdc18f2b792641190c8434d28c8775cf5f9016e6"
+      "bytes": 3358,
+      "sha256": "7f153b180336b17268c7a25c2afd66a5e0497432e9f9e01bd39e7571ee482e4d",
+      "role": "supporting documentation"
+    },
+    {
+      "name": "index.html",
+      "bytes": 94046,
+      "sha256": "61693423da32a1d966eecc67898382f5df4bf3e0a6870b3e2242658ab1a75a1e",
+      "role": "laboratory homepage",
+      "html_provenance": {
+        "release-id": "EPYRA-20261226-INDEX-V1.1-3E101ECA470D",
+        "revision-id": "EPYRA-20261226-INDEX-V1.1-3E101ECA470D",
+        "release-date": "2026-12-26",
+        "build-date": "2026-12-26",
+        "content-version": "2026-12-26",
+        "requirements-id": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-revision": "PE-REQ-20261226-COLLECTION-1.1",
+        "requirements-sha256": "37b07ffe810a4bcbc5c1ab735d6854d287fac2b2a1e5b24ba493fc9919e45063",
+        "collection-version": "1.1",
+        "publication-status": "prepared-for-publication"
+      }
     }
   ],
-  "release_snapshot": {
-    "assembled_at_utc": "2026-10-07T07:53:11.906978+00:00",
-    "payload_inventory_sha256": "18d92a66b2629beed5fd7a1b0f32e6b45547bcfa7d24cb1b41234c79ec6c3df3",
-    "inventory_digest_method": "SHA-256 of UTF-8 compact JSON array of name, bytes and sha256 objects in this files order; final file hashes identify the release payload"
-  },
   "requirements_document": {
     "filename": "Common_Power_Electronics_HTML_Requirements.md",
-    "identifier": "PE-REQ-20261005-COLLECTION-VERSION-68C776D76629",
-    "sha256": "6f719e019a25f9fc77efbc7705f9d177331a6badbeae3b3c1c1db0cc80974055",
-    "included_in_package": false,
-    "note": "The referenced authoring requirements are external to this 27-file educational package; the original guide bytes are preserved."
+    "identifier": "PE-REQ-20261226-COLLECTION-1.1",
+    "sha256": "37b07ffe810a4bcbc5c1ab735d6854d287fac2b2a1e5b24ba493fc9919e45063",
+    "included_in_package": true,
+    "note": "Authoring requirements for edition 1.1. Every HTML file records this identifier and the full SHA-256 digest of the guide."
+  },
+  "published_comparison_baseline": {
+    "version": "1.0.1",
+    "publication_date": "2026-10-10",
+    "version_doi": "10.5281/zenodo.23284179",
+    "record_url": "https://zenodo.org/records/23284179",
+    "github_release_url": "https://github.com/agyepes/power-electronics-interactive-html/releases/tag/v1.0.1",
+    "zip_filename": "Interactive_HTML_Learning_Resources_for_Power_Electronics_v1.0.1.zip",
+    "zip_bytes": 1625668,
+    "zip_sha256": "422495c2249f615ce28fc5dc335750273271d36281fa85884599c3f33f41b4c8",
+    "github_commit": "0ff6d45735cbf1fe9f7e453d8d25a59096044e6c",
+    "interactive_laboratory_count": 13,
+    "active_question_count": 194,
+    "package_file_count": 27,
+    "comparison_date": "2026-12-26",
+    "note": "The ZIP checksum and file inventory identify the Zenodo release used for the comparison in CHANGELOG.md."
+  },
+  "student_work": {
+    "local_storage": "All 16 laboratories preserve their notes and authored self-assessment records when local browser storage is available. Language uses separate keys. See USER_GUIDE.md for failed-save, export, moving-file and erase behavior.",
+    "new_persistence_laboratories": [
+      3,
+      14,
+      15,
+      16
+    ],
+    "repaired_pending_selection_laboratories": [
+      1,
+      2
+    ],
+    "active_question_counts": {
+      "01": 28,
+      "02": 24,
+      "03": 8,
+      "04": 10,
+      "05": 12,
+      "06": 8,
+      "07": 8,
+      "08": 16,
+      "09": 16,
+      "10": 16,
+      "11": 16,
+      "12": 16,
+      "13": 16,
+      "14": 15,
+      "15": 20,
+      "16": 28
+    },
+    "total_active_questions": 257
+  },
+  "release_snapshot": {
+    "preparation_date": "2026-12-26",
+    "status": "prepared-for-publication",
+    "payload_inventory_sha256": "93cc4e076b36b838f5d5525d936f9dca2d786d6101e2895954f7c4394f019910",
+    "inventory_digest_method": "SHA-256 of UTF-8 compact JSON array of name, bytes and sha256 objects in files order; ensure_ascii=false",
+    "html_identifier_method": "For each HTML, replace every occurrence of its release/revision ID with EPYRA_PUBLIC_RELEASE_ID_PLACEHOLDER; SHA-256 that UTF-8 source; use the first 12 uppercase hex digits after the component/date/version prefix. The manifest records the full final-file SHA-256 separately."
+  },
+  "rectifier_configuration": {
+    "laboratories": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "options": [
+      "optional antiparallel freewheeling diode for supported series loads in 06–13",
+      "explicit ideal/constant semiconductor forward-drop selection",
+      "supported series DC source of voltage E"
+    ],
+    "new_freewheeling_laboratories": [
+      7,
+      8,
+      9,
+      11,
+      12,
+      13
+    ],
+    "new_forward_drop_switch_laboratories": [
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "E_support": "Retained existing source and sign/range domains; no series E in the separate parallel capacitor-filter model.",
+    "capacitor_filter_scope": "For R‖C in 06–13, E is absent and the freewheeling option is cleared and disabled. A return to a series load restores the selection.",
+    "verification_scope": "See the verification scope in COLLECTION_DESCRIPTION.md and the circuit-specific limitations in the laboratories.",
+    "freewheeling_laboratories": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "fixed_diode_laboratories": [],
+    "load_progression": {
+      "Essentials": [
+        "R",
+        "RL"
+      ],
+      "Intermediate, Extended and Advanced": [
+        "R",
+        "RL",
+        "RE",
+        "RLE",
+        "R‖C"
+      ]
+    }
+  },
+  "inverter_configuration": {
+    "laboratories": [
+      14,
+      15,
+      16
+    ],
+    "loads": [
+      "R",
+      "RL"
+    ],
+    "initial_load": "RL",
+    "three_phase_connection_options": [
+      "floating star",
+      "delta"
+    ],
+    "initial_three_phase_connection": "floating star",
+    "dead_time_initial_us": 0,
+    "dead_time_introduced_at": "Intermediate"
   }
 }

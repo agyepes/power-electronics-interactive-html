@@ -2,47 +2,33 @@
 
 ## Collection overview
 
-Author: Alejandro Gómez Yepes  
-Affiliation: Universidade de Vigo  
-Collection version: 1.0.1  
-Release date: 2026-10-10  
-First collection release: 2026-10-07  
-Zenodo version DOI: [10.5281/zenodo.23284179](https://doi.org/10.5281/zenodo.23284179)  
-Collection concept DOI: [10.5281/zenodo.23244290](https://doi.org/10.5281/zenodo.23244290)  
-Online collection: [https://agyepes.github.io/power-electronics-interactive-html/](https://agyepes.github.io/power-electronics-interactive-html/)  
-Archived release: [Zenodo](https://zenodo.org/records/23284179) · [GitHub version 1.0.1](https://github.com/agyepes/power-electronics-interactive-html/releases/tag/v1.0.1)
+**Version 1.1** · Alejandro Gómez Yepes · Universidade de Vigo
 
-Thirteen interactive HTML laboratories support university-level Power Electronics learning through explanations, calculations, plots and self-assessment. The collection is intended for students, instructors using demonstrations or guided activities, and independent learners with basic circuit knowledge.
+Explore 16 interactive laboratories in English, Spanish or Galician. Predict what a circuit will do, change one setting and compare your prediction with the readings, conduction paths and plots. The collection supports university courses, classroom demonstrations and independent practice.
 
 ### Start here
 
-Use the [online collection](https://agyepes.github.io/power-electronics-interactive-html/) or [download the complete version 1.0.1 ZIP](https://github.com/agyepes/power-electronics-interactive-html/releases/download/v1.0.1/Interactive_HTML_Learning_Resources_for_Power_Electronics_v1.0.1.zip). The [GitHub release](https://github.com/agyepes/power-electronics-interactive-html/releases/tag/v1.0.1) identifies this exact collection snapshot.
+1. Extract the entire ZIP into one folder. Keep the filenames unchanged.
+2. Open [index.html](index.html) in a browser with JavaScript enabled. Choose a language and a laboratory.
+3. Use **Go to section** to reach an experiment or question. Use **Export** to keep a copy of your work.
 
-Open [index.html](index.html) in a browser with JavaScript enabled. For a download, extract the whole collection first and retain the filenames and folder contents. Each laboratory contains its own scripts and styling and can run offline; external reference links require an internet connection.
+All labs run offline. External references need an internet connection. The [online collection](https://agyepes.github.io/power-electronics-interactive-html/) may show a different version. The final footer identifies the version in use.
 
-Read [DOCUMENTATION.html](DOCUMENTATION.html) for the browser-readable user guide, module description, licensing summary, citation instructions and change log. Its content is also supplied in the editable documents below.
+Open [DOCUMENTATION.html](DOCUMENTATION.html) for the user guide, learning objectives, model limits, licences and citation instructions. Start with **Quick guide** on the homepage for a short introduction in the selected language.
 
-### Accompanying documents
+### What changed from 1.0.1
 
-| Document | Purpose |
-| --- | --- |
-| [USER_GUIDE.md](USER_GUIDE.md) | Opening the collection, languages, levels, exports, printing, offline use and the per-laboratory saving table |
-| [COLLECTION_DESCRIPTION.md](COLLECTION_DESCRIPTION.md) | Audience, prerequisites, learning objectives, exact module inventory, model limits and verification scope |
-| [LICENSING.txt](LICENSING.txt) | Component-specific reuse terms and attribution guidance |
-| [LICENSE-CONTENT.txt](LICENSE-CONTENT.txt) and [LICENSE-CODE.txt](LICENSE-CODE.txt) | Complete CC BY 4.0 and MIT legal terms |
-| [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) | External references, third-party terms and credits |
-| [CITATION.md](CITATION.md) | Author, title, version, publication fields, citation templates and version/concept DOI guidance |
-| [CHANGELOG.md](CHANGELOG.md) | Release history, subsequent version plans and integrity-file conventions |
-| [MANIFEST.json](MANIFEST.json) and [SHA256SUMS.txt](SHA256SUMS.txt) | Exact expected filenames, sizes, SHA-256 checksums and HTML source provenance |
-| [ZENODO_METADATA.txt](ZENODO_METADATA.txt) | Release metadata, identifiers and component-specific licence scopes |
+Version 1.1 adds three inverter labs and 63 questions, bringing the totals to **16 labs and 257 self-assessment questions**. All labs can now save work in the browser. The rectifiers share a progression of load options, and each series load can include a freewheeling diode. Read the [full comparison](DOCUMENTATION.html#changes) with [version 1.0.1](https://zenodo.org/records/23284179) or open [CHANGELOG.md](CHANGELOG.md).
 
-### Laboratories in version 1.0.1
+**Upgrading from 1.0.1?** Export any open work in Lab 03 before leaving the page. That version of the RMS lab kept work only in the open page. The other twelve existing labs retain their storage keys for compatible records. Moving files or changing browsers can still affect access to saved work.
+
+### Laboratories in version 1.1
 
 | No. | Laboratory | File |
 | --- | --- | --- |
 | 01 | Power semiconductor devices | [01 - Power Semiconductor Devices.html](01%20-%20Power%20Semiconductor%20Devices.html) |
 | 02 | Control and protection in power electronics | [02 - Control and Protection in Power Electronics.html](02%20-%20Control%20and%20Protection%20in%20Power%20Electronics.html) |
-| 03 | RMS and mean value calculation | [03 - RMS and Mean Value Calculation Review.html](03%20-%20RMS%20and%20Mean%20Value%20Calculation%20Review.html) |
+| 03 | RMS and mean value calculation review | [03 - RMS and Mean Value Calculation Review.html](03%20-%20RMS%20and%20Mean%20Value%20Calculation%20Review.html) |
 | 04 | Fourier harmonic decomposition | [04 - Fourier Harmonic Decomposition.html](04%20-%20Fourier%20Harmonic%20Decomposition.html) |
 | 05 | Three-phase electrical system review | [05 - Three-Phase Electrical System Review.html](05%20-%20Three-Phase%20Electrical%20System%20Review.html) |
 | 06 | Single-phase half-wave diode rectifier | [06 - Uncontrolled Rectifiers - Single-Phase Half-Wave.html](06%20-%20Uncontrolled%20Rectifiers%20-%20Single-Phase%20Half-Wave.html) |
@@ -53,42 +39,64 @@ Read [DOCUMENTATION.html](DOCUMENTATION.html) for the browser-readable user guid
 | 11 | Single-phase fully controlled SCR bridge | [11 - Controlled Rectifiers - Single-Phase Full-Wave.html](11%20-%20Controlled%20Rectifiers%20-%20Single-Phase%20Full-Wave.html) |
 | 12 | Three-phase half-wave SCR rectifier | [12 - Controlled Rectifiers - Three-Phase Half-Wave.html](12%20-%20Controlled%20Rectifiers%20-%20Three-Phase%20Half-Wave.html) |
 | 13 | Three-phase fully controlled SCR bridge | [13 - Controlled Rectifiers - Three-Phase Full-Wave.html](13%20-%20Controlled%20Rectifiers%20-%20Three-Phase%20Full-Wave.html) |
+| 14 | Single-phase half-bridge inverter | [14 - Inverters - Single-Phase Half-Bridge.html](14%20-%20Inverters%20-%20Single-Phase%20Half-Bridge.html) |
+| 15 | Single-phase full-bridge inverter | [15 - Inverters - Single-Phase Full-Bridge.html](15%20-%20Inverters%20-%20Single-Phase%20Full-Bridge.html) |
+| 16 | Three-phase inverter | [16 - Inverters - Three-Phase.html](16%20-%20Inverters%20-%20Three-Phase.html) |
 
-Version 1.0.1 includes power semiconductor devices, control and protection, three concept reviews and eight rectifier laboratories. Each diode/SCR group covers single-phase and three-phase half-wave and full-wave circuits. Dedicated inverter and DC/DC laboratories are planned for a future version. Existing controlled rectifiers already address inverting operation where their circuit assumptions permit it.
+Start with Labs 01–05 for devices, control and three concept reviews. Basic circuit analysis, R/L/C behaviour, algebra, trigonometry and sinusoidal AC signals are useful prerequisites. The advanced sections also draw on integration, Fourier analysis and differential equations.
 
-### Languages and prerequisites
+Labs 06–13 compare half-wave and full-wave diode and thyristor (SCR) rectifiers. Start with R or RL. From Intermediate, try RE, RLE or R‖C and explore forward drops. In Labs 08 and 09, investigate why a connected freewheeling diode can remain off.
 
-The laboratory interfaces provide English, Spanish and Galician; explanatory documentation is in English. A first opening without a saved preference starts in English. Each laboratory can remember its own last selected language when browser storage is available.
-
-Basic circuit analysis, R/L/C behaviour, algebra, trigonometry and sinusoidal AC signals are the foundations. Integration, Fourier representation and differential equations support the more advanced sections. Use the reviews and stated model assumptions before interpreting a calculated result.
+Labs 14–16 explore voltage-source inverters with R or RL loads. Compare switching methods and, from Intermediate, try turn-on dead time. In Lab 16 compare floating star and delta connections. DC/DC converters are outside this collection.
 
 ### Preserve student work
 
-Laboratory **03 — RMS and mean values** keeps notes and answers **only in the open page**. Export them before reloading, closing or navigating away. The other 12 laboratories can retain student notes and assessment records in local browser storage when it is available; that storage is not a portable backup.
+Check the save notice. **If a save fails, export before leaving or reloading.** Keep a copy before moving files, switching browsers or changing devices. Offline and hosted copies use separate storage.
 
-Export notes and answers using the controls listed in [USER_GUIDE.md](USER_GUIDE.md). Fourier and rectifier numerical CSVs do not include their self-assessment notes: use the separate TXT export too. Do not assume work transfers between local files and the hosted website, different addresses, browsers or computers. There is no general import or automatic synchronisation facility.
+Use TXT for your notes and answers. Save CSV separately when you also need numerical data. The [user guide](USER_GUIDE.md) lists the available formats and explains how to print. Exports cannot be imported to restore a session.
 
-### Authorship and licences
+### Accompanying documents
 
-Alejandro Gómez Yepes is the named author, affiliated with Universidade de Vigo. He used ChatGPT (OpenAI) and Claude (Anthropic) as AI tools to help generate and refine the HTMLs; this does not imply company collaboration or endorsement.
+| Document | Purpose |
+| --- | --- |
+| [USER_GUIDE.md](USER_GUIDE.md) | Languages, levels, phone controls, saving, exports and printing |
+| [COLLECTION_DESCRIPTION.md](COLLECTION_DESCRIPTION.md) | Audience, objectives, model assumptions and verification scope |
+| [CHANGELOG.md](CHANGELOG.md) | Changes from 1.0.1 to 1.1 |
+| [CITATION.md](CITATION.md) | Citing the collection or a particular version |
+| [LICENSING.txt](LICENSING.txt) | Reuse and attribution by component |
+| [LICENSE-CONTENT.txt](LICENSE-CONTENT.txt) and [LICENSE-CODE.txt](LICENSE-CODE.txt) | CC BY 4.0 and MIT licence texts |
+| [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) | External references, third-party terms and credits |
+| [MANIFEST.json](MANIFEST.json) and [SHA256SUMS.txt](SHA256SUMS.txt) | File inventory, sizes, HTML identifiers and checksums |
+| [ZENODO_METADATA.txt](ZENODO_METADATA.txt) | Descriptive metadata for the course and its archive |
+| [Common_Power_Electronics_HTML_Requirements.md](Common_Power_Electronics_HTML_Requirements.md) | Authoring and verification requirements for the laboratories |
 
-Original educational content and diagrams, educational strings/questions embedded in scripts, explanatory documentation and collection metadata use **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**. Original implementation code, CSS and structural HTML use **[MIT](https://opensource.org/license/mit)**. The grants apply to different components of each mixed file. The code drawing a diagram is MIT; its original educational visual content is CC BY 4.0.
+### Authorship, citation and licences
 
-Both licences permit commercial reuse subject to their terms. Preserve the content attribution, licence link and change notices required by CC BY 4.0, and the copyright/permission notice required by MIT. Student-authored work remains the students' own work; third-party material retains its own terms. Read [LICENSING.txt](LICENSING.txt) and the full legal texts.
+Alejandro Gómez Yepes, Universidade de Vigo, used ChatGPT (OpenAI) and Claude (Anthropic) to help generate and refine the resources. This acknowledgement implies no company collaboration or endorsement.
+
+The [collection DOI](https://doi.org/10.5281/zenodo.23244290) covers all published versions. For an exact citation, select version **1.1** on Zenodo and use the DOI and date shown on that record. See [CITATION.md](CITATION.md).
+
+Original educational content, diagrams, embedded questions, explanatory documentation and collection metadata use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Original JavaScript application logic, CSS and structural HTML use [MIT](https://opensource.org/license/mit). The code that draws a diagram uses MIT. Its educational visual content uses CC BY 4.0.
+
+Both licences permit commercial reuse subject to their terms. Follow the attribution and notice requirements in [LICENSING.txt](LICENSING.txt). Students retain their own work. Third-party material retains its own terms.
 
 ### Verify the package
 
-[MANIFEST.json](MANIFEST.json) inventories the payload files and records the complete expected filename set. [SHA256SUMS.txt](SHA256SUMS.txt) lists SHA-256 values for every package file except itself, including the manifest. The manifest excludes both integrity files to avoid self-reference.
+The ZIP contains 31 files. [MANIFEST.json](MANIFEST.json) lists all expected filenames and describes the 29 payload files. [SHA256SUMS.txt](SHA256SUMS.txt) checks every file except itself, including the manifest. The build date in the manifest identifies the build. Zenodo records the publication date separately.
 
-On Windows, open PowerShell in the extracted folder and run:
+With GNU coreutils, run `sha256sum -c SHA256SUMS.txt` in the extracted folder. Check for extra files separately.
+
+On Windows, open PowerShell in the extracted folder and run the following read-only check. It includes hidden files and rejects links, directories and unexpected filenames.
 
 ```powershell
 # SPDX-License-Identifier: MIT
 $packageRoot = (Get-Location).Path
 $manifest = Get-Content -LiteralPath (Join-Path $packageRoot 'MANIFEST.json') -Raw -Encoding utf8 | ConvertFrom-Json
 $expectedNames = @($manifest.package.expected_filenames)
-$actualNames = @(Get-ChildItem -LiteralPath $packageRoot -File | Select-Object -ExpandProperty Name)
-if (Compare-Object $expectedNames $actualNames) { throw 'The package has missing or additional files.' }
+$packageEntries = @(Get-ChildItem -LiteralPath $packageRoot -Force -ErrorAction Stop)
+if (@($packageEntries | Where-Object { $_.PSIsContainer -or ($_.Attributes -band [IO.FileAttributes]::ReparsePoint) }).Count) { throw 'The package must contain regular files only, without directories or links.' }
+$actualNames = @($packageEntries | Select-Object -ExpandProperty Name)
+if (Compare-Object $expectedNames $actualNames -CaseSensitive) { throw 'The package has missing or additional files.' }
 $seenNames = @{}
 $checksumRows = Get-Content -LiteralPath (Join-Path $packageRoot 'SHA256SUMS.txt') -Encoding utf8
 foreach ($row in $checksumRows) {
@@ -110,20 +118,10 @@ foreach ($row in $checksumRows) {
     }
     if ($actualHash -ne $expectedHash) { throw "Checksum mismatch: $packageName" }
 }
-if (Compare-Object @($expectedNames | Where-Object { $_ -ne 'SHA256SUMS.txt' }) @($seenNames.Keys)) { throw 'The checksum list does not cover the expected files.' }
+if (Compare-Object @($expectedNames | Where-Object { $_ -ne 'SHA256SUMS.txt' }) @($seenNames.Keys) -CaseSensitive) { throw 'The checksum list does not cover the expected files.' }
 'The expected filenames and all listed checksums match.'
 ```
 
-The Windows example checks the complete expected filename set as well as all listed hashes. On systems with GNU coreutils, `sha256sum -c SHA256SUMS.txt` checks the listed hashes from the extracted folder; compare the filename set separately to detect additional unlisted files. These commands read files; they do not modify the package. Checksum equality does not independently authenticate its source.
+Matching checksums help detect changes. Use a trusted source for the archive and its companion checksum.
 
-The PowerShell code example above is original implementation code under MIT; the surrounding explanatory text uses CC BY 4.0. Retain the notice in [LICENSE-CODE.txt](LICENSE-CODE.txt) when reusing that code.
-
-### Publication information
-
-Version 1.0.1, released on **10 October 2026**, is a documentation and publication-metadata correction. It includes its own [Zenodo version DOI](https://doi.org/10.5281/zenodo.23284179), updated citation and download links, consistent collection labels, and regenerated integrity files. The thirteen laboratories, educational models, questions, saved-work keys and export schemas are retained.
-
-The collection was first published as version 1.0 on GitHub on **7 October 2026** and archived on Zenodo on **8 October 2026**. Its [original GitHub release](https://github.com/agyepes/power-electronics-interactive-html/releases/tag/v1.0) and [version 1.0 Zenodo archive](https://doi.org/10.5281/zenodo.23244291) remain available with their original files and checksums.
-
-[CITATION.md](CITATION.md) provides the citation for this exact release. [ZENODO_METADATA.txt](ZENODO_METADATA.txt) records its publication metadata and the component-specific licence scopes. The [concept DOI](https://doi.org/10.5281/zenodo.23244290) represents the evolving collection; cite the version DOI for reproducible use of these files.
-
-Keep released archives and their checksums unchanged. Record later corrections or additions in a new collection release and a new version of the same Zenodo record. Public HTML basenames stay stable so course and external links continue working.
+The PowerShell example uses MIT. Retain the notice in [LICENSE-CODE.txt](LICENSE-CODE.txt) when reusing the code. The surrounding explanation uses CC BY 4.0.
