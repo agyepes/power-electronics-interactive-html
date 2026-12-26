@@ -1,49 +1,55 @@
 # Interactive HTML Learning Resources for Power Electronics
 
-## Change log
+## Changes from 1.0.1 to 1.1
 
-Author: Alejandro Gómez Yepes  
-Affiliation: Universidade de Vigo  
-Collection version: 1.0.1  
-Release date: 2026-10-10  
-First collection release: 2026-10-07  
-Zenodo version DOI: [10.5281/zenodo.23284179](https://doi.org/10.5281/zenodo.23284179)  
-Collection concept DOI: [10.5281/zenodo.23244290](https://doi.org/10.5281/zenodo.23244290)  
-Online collection: [https://agyepes.github.io/power-electronics-interactive-html/](https://agyepes.github.io/power-electronics-interactive-html/)  
-Archived release: [Zenodo](https://zenodo.org/records/23284179) · [GitHub version 1.0.1](https://github.com/agyepes/power-electronics-interactive-html/releases/tag/v1.0.1)
+Alejandro Gómez Yepes · Universidade de Vigo
 
-### Version 1.0.1 — 10 October 2026
+Version **1.1** adds three voltage-source inverter labs and 63 self-assessment questions. The eight rectifier labs now share load and device controls so that students can compare circuits under matching conditions.
 
-**Documentation and publication-metadata correction.** Added the reserved version DOI [10.5281/zenodo.23284179](https://doi.org/10.5281/zenodo.23284179) to the homepage, citation instructions and release metadata before freezing this package. Replaced outdated current-release Zenodo notices, updated documentation and download links, and recorded the original version 1.0 archive separately.
+The table compares [version 1.0.1 on Zenodo](https://zenodo.org/records/23284179), published on 10 October 2026, with version 1.1.
 
-Updated the common collection label to 1.0.1 in the homepage and all thirteen laboratory footers. Each changed HTML has a new internal revision identifier and its immediate parent hash. Filenames, model/application scripts, educational questions, browser-storage keys and export schemas are preserved. Regenerated the browser-readable documentation, manifest and SHA-256 list. The GitHub and Zenodo downloads use the identical new ZIP.
+| Collection | 1.0.1 | 1.1 |
+| --- | ---: | ---: |
+| Interactive laboratories | 13 | 16 |
+| Dedicated inverter laboratories | 0 | 3 |
+| Active self-assessment questions | 194 | 257 |
+| Labs that can save student work locally | 12 | 16 |
+| Files in the course ZIP | 27 | 31 |
 
-The original version 1.0 GitHub tag, release assets and Zenodo version DOI remain intact. This release adds no new laboratories. Numerical and browser checks from the original educational review retain the scope stated in [COLLECTION_DESCRIPTION.md](COLLECTION_DESCRIPTION.md).
+### New inverter labs
 
-### Version 1.0 — 7 October 2026
+- **14 · Single-phase half bridge.** Compare square-wave operation with sinusoidal pulse-width modulation (PWM) on a split DC supply. Follow the current through switches and antiparallel diodes. **15 questions.**
+- **15 · Single-phase full bridge.** Compare square waves, phase shifts, multiple equal-width pulses and bipolar or unipolar sinusoidal PWM. Examine how current flows at zero output voltage. **20 questions.**
+- **16 · Three-phase inverter.** Compare 180° and 120° six-step operation, sinusoidal PWM, third-harmonic injection and carrier-based space-vector PWM. Switch from the default floating star to delta and compare line and branch currents. **28 questions.**
 
-**First public release.** The collection is available through [GitHub Pages](https://agyepes.github.io/power-electronics-interactive-html/) and the [version 1.0 GitHub release](https://github.com/agyepes/power-electronics-interactive-html/releases/tag/v1.0). The identical original ZIP was archived on Zenodo on **8 October 2026**, under [DOI 10.5281/zenodo.23244291](https://doi.org/10.5281/zenodo.23244291). The original package recorded that archive as pending because it was prepared before the deposit; its archived bytes are preserved. The entries below describe preparation of this first release, not earlier published versions.
+All three labs offer resistive (R) and series resistive–inductive (RL) loads at every level. From **Intermediate**, students can add turn-on dead time and see when it suppresses a pulse. The slider range adapts to the switching pattern and frequency without changing the selected delay.
 
-The released collection contains the homepage and 13 numbered laboratories listed in [COLLECTION_DESCRIPTION.md](COLLECTION_DESCRIPTION.md). Their public filenames use English names and an ordered 01–13 prefix; `index.html` remains the homepage.
+### Rectifiers and circuit calculations
 
-The preparation established the common collection title, author, Universidade de Vigo affiliation and version 1.0 label, repaired collection navigation, and added CC BY 4.0/MIT notices with distinct educational-content and implementation-code scopes. The AI-tool acknowledgement was retained.
+- **Loads.** All eight rectifiers offer R and RL at **Essentials**. From **Intermediate**, students can add a series DC source (RE or RLE) or study a capacitor filter (R‖C). Examples, questions and guided activities follow the same progression. All eight already supported E in 1.0.1. Each retains its own limits.
+- **Freewheeling.** The optional diode across a series load was available in Labs 06 and 10. All eight rectifiers now offer it. Selecting R‖C disconnects it. Returning to a series load restores the selection.
+- **Forward drops.** Labs 09–13 join 06–08 in offering an explicit switch between ideal devices and constant forward drops. Previously, users set the drop to zero in 09–13. Turning the switch off now preserves the entered value.
+- **Conduction.** In Lab 07 the diode can conduct near a source zero crossing with forward drops enabled. Lab 08 explains why the optional diode stays blocked. In Lab 09 it normally stays blocked, but it can conduct if the load current is positive and the highest and lowest phase voltages differ by less than one diode drop.
+- **Switching events.** When a firing instant coincides with the boundary between periods, the corrected left-hand sample gives the state immediately before firing.
 
-The educational/functionality review on 6 October 2026 corrected saved-work recovery, calculation-failure handling and print flow, and repaired expanded-plot legend layout in the controlled rectifiers. The recorded checks covered numerical reference cases, assessment content and grading, languages, exports, notes, local HTTP, offline extraction and printing within the scope described in the collection description.
+### Learning and navigation
 
-The subsequent source-voltage updates to laboratories 09 and 13 added all six directed line voltages and separate phase-voltage visibility. The default view displays line voltages and hides phase voltages. The numerical models were preserved.
+- The index groups fundamentals, rectifiers and inverters. Returning from a lab brings its card back into view. Every lab offers **Go to section**. Shorter prompts in English, Spanish and Galician connect predictions to measurements.
+- Labs 01–05 clarify device thresholds, gate signals, mean and RMS values, Fourier components and three-phase timing. Revised plots and equations keep labels, units and symbols together on small screens.
+- In Labs 06–16 the angle control sits below the circuit. Colour and line weight highlight the conducting path. Trace selectors sit with their plots. Phones can show a brief results preview while a slider moves.
+- In the converter labs, **Model and assumptions** and **What to notice now** start open at Essentials and folded at higher levels. Self-assessment starts folded at each level. Returning to a level restores these panel choices during the visit.
+- Labs 01–13 still have 194 active questions. Review links lead back to relevant lessons. Lab 09 distinguishes phase-current distortion from diode-current distortion. The RE questions in 10 and 11 first appear at Intermediate.
+- Lab 11 replaces an ambiguous capacitor question. Previous attempts remain in the work history and do not affect the current score. Lab 13 corrects the explanation of the 47.75 V alternative.
+- In the Fourier and converter labs, feedback distinguishes the first unaided answer, subsequent attempts and solutions viewed before answering.
 
-The documentation preparation on **7 October 2026 (Europe/Madrid)** added the user guide, collection description, citation instructions, this change log, a browser-readable documentation page, and an exact file manifest and SHA-256 list. The homepage links the documentation in EN/ES/GL. These preparation entries identify work completed before release; the first public release date is 7 October 2026.
+### Saved work, exports and compatibility
 
-The publication preparation added the stable website and download addresses, current release citation and publication date. GitHub deployment configuration and repository citation metadata are kept outside the downloadable collection. The original 13 laboratory files and their numerical, storage and export behavior are unchanged from the reviewed preparation.
+Lab 03 now saves work locally when browser storage is available. Labs 01–02 restore pending choices without counting them as attempts. The labs report save and erase failures. If a saved record can only be read in part, the text export preserves the original record for recovery.
 
-### Planned future work
+**Export open work before moving or replacing files**, especially in Lab 03 of version 1.0.1. Browser storage depends on the profile and file location. Online and offline copies do not synchronise.
 
-Dedicated laboratories on inverters and DC/DC converters are planned for a future collection version, tentatively version 2. Additional modules and their eventual release date will be recorded when they exist and are reviewed; they are not files in version 1.0.1.
+The **Export** menu distinguishes work and answers (TXT) from numerical data (CSV). Rectifier CSV files include additional settings and freewheeling data where applicable. Inverter CSV files include switching events and harmonics. Match columns by name. Printed plots retain keys for the selected traces.
 
-### Identify an exact package
+The screen and print footers identify the collection version. Each export also identifies the specific HTML file that produced it. Existing work keys stay independent of these version labels.
 
-The public collection label of this package is **1.0.1**. Individual HTMLs also retain internal release identifiers and parent provenance, which identify their source revisions. [MANIFEST.json](MANIFEST.json) records the current file sizes, SHA-256 values and HTML provenance; [SHA256SUMS.txt](SHA256SUMS.txt) includes the manifest's own hash.
-
-The two integrity files cannot both include their own hashes without a circular dependency. `MANIFEST.json` therefore inventories every package file **except `MANIFEST.json` and `SHA256SUMS.txt`**. `SHA256SUMS.txt` hashes every package file **except itself**, including `MANIFEST.json`. The manifest also records the complete expected filename set.
-
-Regenerate both integrity files after any content or metadata edit. A checksum establishes equality with the bytes listed in this package; it does not independently authenticate the author or a download source. Keep the final released archive and its externally recorded archive checksum with the publication record.
+The ZIP retains the 27 filenames from 1.0.1 and adds the three inverter files and the [authoring requirements](Common_Power_Electronics_HTML_Requirements.md). The [manifest](MANIFEST.json) lists all 31 files and gives checksums for the 29 payload files. [SHA256SUMS.txt](SHA256SUMS.txt) also covers the manifest. The [licence scopes](LICENSING.txt) remain CC BY 4.0 for original teaching content and MIT for original code.

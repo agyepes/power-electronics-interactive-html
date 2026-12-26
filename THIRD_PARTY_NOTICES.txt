@@ -1,5 +1,5 @@
 Interactive HTML Learning Resources for Power Electronics
-Third-party references and notices - collection version 1.0.1
+Third-party references and notices - collection version 1.1
 
 The collection licences apply to the original components described in
 LICENSING.txt. External reference works and other third-party material
@@ -70,6 +70,28 @@ EXTERNAL TECHNICAL REFERENCES BY LABORATORY
 
 13 - Controlled Rectifiers - Three-Phase Full-Wave.html
 - https://www.st.com/resource/en/application_note/cd00003854-thyristors-and-triacs-latching-current-stmicroelectronics.pdf
+
+14 - Inverters - Single-Phase Half-Bridge.html
+- https://community.altair.com/discussion/38550/pre-built-switch-modules-psim-v12
+- https://www.mathworks.com/help/simscape-electrical/ug/example-model-single-phase-half-bridge-inverter-ideal-switches.html
+- https://www.mouser.com/pdfDocs/Infineon-Deadtime_calculation_for_IGBT_modules-ApplicationNotes-v01_10-EN.pdf
+- https://www.infineon.com/assets/row/public/documents/60/42/infineon-deadtime-calculation-for-igbt-modules-applicationnotes-en.pdf?fileId=db3a30431a5c32f2011a5daefc41005b
+- https://www.ti.com/lit/an/sprad12a/sprad12a.pdf
+
+15 - Inverters - Single-Phase Full-Bridge.html
+- https://imperix.com/doc/implementation/introduction-to-single-phase-inverter
+- https://www.ti.com/tool/TIDM-HV-1PH-DCAC
+- https://www.ti.com/lit/ug/tidub21d/tidub21d.pdf
+- https://www.mouser.com/pdfDocs/Infineon-Deadtime_calculation_for_IGBT_modules-ApplicationNotes-v01_10-EN.pdf
+- https://www.infineon.com/assets/row/public/documents/60/42/infineon-deadtime-calculation-for-igbt-modules-applicationnotes-en.pdf?fileId=db3a30431a5c32f2011a5daefc41005b
+- https://www.ti.com/lit/an/sprad12a/sprad12a.pdf
+
+16 - Inverters - Three-Phase.html
+- https://imperix.com/doc/implementation/space-vector-modulation
+- https://software-dl.ti.com/processor-industrial-sw/esd/motor_control_sdk/am243x/2025_00_00_06/docs/api_guide_am243x/svgen_8h_source.html
+- https://www.mathworks.com/help/mcb/ref/sixstepcommutation.html
+- https://www.st.com/resource/en/application_note/an4220-bldc-motor-control-with-6step-on-stm32-stmicroelectronics.pdf
+- https://www.ee.iitb.ac.in/~sequel/sequelapp/PE_3ph_VSI_2.pdf
 
 OTHER NAMES AND CREDITS
 
