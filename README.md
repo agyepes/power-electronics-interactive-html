@@ -1,52 +1,58 @@
 # Interactive HTML Learning Resources for Power Electronics
 
 **Alejandro Gómez Yepes · Universidade de Vigo**  
-Collection version **1.0.1** · Release **10 October 2026** · First collection release **7 October 2026**
+Version **1.1** · 26 December 2026 · English, Spanish and Galician
 
-Thirteen interactive laboratories for university-level Power Electronics learning, with interfaces in English, Spanish and Galician. The collection covers power semiconductor devices, control and protection, mean/RMS values, Fourier harmonics, three-phase electrical systems and eight diode/SCR rectifier laboratories.
+[Open the laboratories](https://agyepes.github.io/power-electronics-interactive-html/) · [Download version 1.1](https://github.com/agyepes/power-electronics-interactive-html/releases/download/v1.1/Interactive_HTML_Learning_Resources_for_Power_Electronics_v1.1.zip) · [Read the user guide](https://agyepes.github.io/power-electronics-interactive-html/DOCUMENTATION.html) · [View the GitHub release](https://github.com/agyepes/power-electronics-interactive-html/releases/tag/v1.1) · [View the Zenodo archive](https://doi.org/10.5281/zenodo.25665873)
 
-- **[Use the laboratories online](https://agyepes.github.io/power-electronics-interactive-html/)**
-- **[Download the complete version 1.0.1 ZIP](https://github.com/agyepes/power-electronics-interactive-html/releases/download/v1.0.1/Interactive_HTML_Learning_Resources_for_Power_Electronics_v1.0.1.zip)**
-- **[Read the user guide](https://agyepes.github.io/power-electronics-interactive-html/DOCUMENTATION.html)**
-- **[View the version 1.0.1 release](https://github.com/agyepes/power-electronics-interactive-html/releases/tag/v1.0.1)**
-- **[View the version 1.0.1 Zenodo archive](https://doi.org/10.5281/zenodo.23284179)**
+Explore **16 interactive laboratories and 257 self-assessment questions**. Predict the effect of a circuit change, adjust a parameter and compare the current paths, waveforms and calculated values with your prediction.
 
-For offline use, extract the complete ZIP and open `index.html`. Retain the delivered filenames and accompanying files. The HTML laboratories contain their own scripts and styling.
+| Labs | Topics |
+| --- | --- |
+| 01–05 | Power semiconductor devices, control and protection, mean and RMS values, Fourier harmonics and balanced three-phase systems |
+| 06–09 | Single-phase and three-phase diode rectifiers in half-wave and full-wave configurations |
+| 10–13 | Single-phase and three-phase thyristor rectifiers in half-wave and full-wave configurations |
+| 14–16 | Single-phase half-bridge, single-phase full-bridge and three-phase voltage-source inverters |
 
-## Preserve your work
+## What changed in 1.1
 
-Export notes and answers before leaving or changing files. Laboratory 03 (RMS and mean values) keeps work only in the open page. The other twelve laboratories can retain work in local browser storage when available. Browser storage is not a portable backup. Work does not automatically transfer between the website and downloaded files, browsers or computers. Numerical CSVs and student-work TXT exports are separate where provided.
+The three new inverter labs add 63 questions. Students can compare switching patterns, explore pulse-width modulation and dead time, and switch between floating star and delta loads in the three-phase lab. All eight rectifier labs now offer optional freewheeling on series loads and a switch for forward voltage drops. See the [change log](collection/CHANGELOG.md) for improvements to navigation, feedback, mobile layouts, printing and local saving.
 
-## Citation and Zenodo archive
+## Offline use and saved work
 
-> Gómez Yepes, A. (2026). *Interactive HTML Learning Resources for Power Electronics* (Version 1.0.1) [Interactive educational resources]. Zenodo. https://doi.org/10.5281/zenodo.23284179
+Extract the complete ZIP into one folder and open `index.html` in a modern browser with JavaScript enabled. Keep the filenames unchanged.
 
-Version 1.0.1, released on **10 October 2026**, corrects publication documentation and collection labels. Its DOI was reserved before freezing the package. The thirteen laboratories and their application logic, questions, saved-work keys and export schemas are retained.
+**Before upgrading, export your work, especially from an open copy of Lab 03 in version 1.0.1.** That edition kept work in Lab 03 only while the page was open. All 16 labs in 1.1 can save work locally when browser storage is available. Work does not synchronise between browsers, devices or online and offline copies. Export notes and answers as TXT and numerical data as CSV where offered.
 
-GitHub and Zenodo provide the identical version 1.0.1 ZIP and checksum companion. ZIP SHA-256: `422495c2249f615ce28fc5dc335750273271d36281fa85884599c3f33f41b4c8`.
+## Citation and downloads
 
-Use the **[version 1.0.1 DOI](https://doi.org/10.5281/zenodo.23284179)** for these exact materials. The **[collection concept DOI](https://doi.org/10.5281/zenodo.23244290)** represents all versions and resolves to the latest published version. [CITATION.cff](CITATION.cff) and the [citation instructions](collection/CITATION.md) identify the current release.
+> Gómez Yepes, A. (2026). *Interactive HTML Learning Resources for Power Electronics* (Version 1.1) [Interactive educational resources]. Zenodo. [10.5281/zenodo.25665873](https://doi.org/10.5281/zenodo.25665873)
 
-The original version 1.0 was first released on GitHub on **7 October 2026** and archived on Zenodo on **8 October 2026**. Its [GitHub release](https://github.com/agyepes/power-electronics-interactive-html/releases/tag/v1.0), [Zenodo version DOI](https://doi.org/10.5281/zenodo.23244291), original ZIP and companion checksum remain unchanged. Original ZIP SHA-256: `1b5dca09820dec1eda8ecd50f9c3410dfd5456be116d19cce2778c0132d94418`. Cite that DOI if you used the original files.
+Use the DOI for the version you used. The [collection DOI](https://doi.org/10.5281/zenodo.23244290) covers all editions. See [CITATION.cff](CITATION.cff) and the [citation guide](collection/CITATION.md).
+
+The complete course ZIP contains 31 files. Download the named ZIP and its [companion checksum](https://github.com/agyepes/power-electronics-interactive-html/releases/download/v1.1/Interactive_HTML_Learning_Resources_for_Power_Electronics_v1.1.zip.sha256) from the release. GitHub also generates source archives that include repository maintenance files.
+
+```text
+445d27f4aa7743bfe3900805fa6a314e4e48c45e4295ffad324633d6eae1f5aa  Interactive_HTML_Learning_Resources_for_Power_Electronics_v1.1.zip
+```
+
+| Earlier edition | GitHub | Zenodo |
+| --- | --- | --- |
+| 1.0.1 · 10 October 2026 | [Release 1.0.1](https://github.com/agyepes/power-electronics-interactive-html/releases/tag/v1.0.1) | [10.5281/zenodo.23284179](https://doi.org/10.5281/zenodo.23284179) |
+| 1.0 · 7 October 2026, archived 8 October | [Release 1.0](https://github.com/agyepes/power-electronics-interactive-html/releases/tag/v1.0) | [10.5281/zenodo.23244291](https://doi.org/10.5281/zenodo.23244291) |
 
 ## Licences and authorship
 
-Original educational content, diagrams and explanatory documentation use **CC BY 4.0**. Original implementation code, CSS and structural HTML use **MIT**. These licences apply to different components, including within each mixed HTML file, and are not alternative whole-file licences. Student-authored work and third-party material retain their own rights. Read the [scope statement](collection/LICENSING.txt), [content licence](collection/LICENSE-CONTENT.txt), [code licence](collection/LICENSE-CODE.txt) and [third-party notices](collection/THIRD_PARTY_NOTICES.txt).
+[CC BY 4.0](collection/LICENSE-CONTENT.txt) covers original teaching material, diagrams, questions, explanations, documentation and collection metadata. [MIT](collection/LICENSE-CODE.txt) covers original implementation code, including JavaScript, CSS and structural HTML. These licences apply to different components within the same HTML files. Student work and third-party material retain their own rights. See the [licence scopes](collection/LICENSING.txt) and [third-party notices](collection/THIRD_PARTY_NOTICES.txt).
 
-The author used ChatGPT (OpenAI) and Claude (Anthropic) as AI tools to help generate and refine the resources. This acknowledgement does not imply collaboration with or endorsement by those companies.
+Alejandro Gómez Yepes used ChatGPT (OpenAI) and Claude (Anthropic) to assist in developing and refining the resources. This acknowledgement does not imply collaboration with or endorsement by either company.
 
-## Collection and release maintenance
+## Maintaining the collection
 
-The `collection` folder contains exactly the downloadable educational package. Repository citation metadata and publishing configuration are outside it. [MANIFEST.json](collection/MANIFEST.json) and [SHA256SUMS.txt](collection/SHA256SUMS.txt) identify the exact package files. Git is configured to preserve their bytes.
+The `collection` directory contains the exact contents of the course ZIP. The [manifest](collection/MANIFEST.json) records the build and its 29 payload files. The [checksum list](collection/SHA256SUMS.txt) covers all 30 other files, including the manifest. The Zenodo record supplies the publication date and version DOI for this build.
 
-GitHub Pages publishes the exact contents of `collection` through its built-in deployment workflow. The `gh-pages` publishing branch contains those files unchanged, plus separate publishing controls that disable Jekyll and Git newline conversion. The downloadable ZIP contains only the 27 collection files.
+Run `python scripts/verify_collection.py` to check the package. GitHub Pages serves the files from the root of `gh-pages`, alongside `.nojekyll` and `.gitattributes`. A push to `main` alone does not deploy the site. To publish the verified, committed files from `main`, run `python scripts/publish_collection.py` with Git and GitHub CLI authenticated for this repository.
 
-The publishing script verifies the complete filename set, checksums and committed source bytes before updating that branch. To publish an intentionally reviewed update, run `python scripts/publish_collection.py` from `main` with Git and GitHub CLI available and authenticated. This explicitly updates the public website; a push to `main` alone does not deploy it. Record any revised collection as a new release before broad distribution.
+For later editions, keep the existing HTML filenames stable, retain earlier tags and downloads, and create a new GitHub release. Use **New version** on the [Zenodo record](https://zenodo.org/records/25665873) and upload the same ZIP and checksum. Keep automatic GitHub archiving disabled to avoid duplicate Zenodo records. Update the repository citation metadata for the new DOI and check both public downloads.
 
-The version 1.0 release tag and downloadable package are retained unchanged; citation links in release notes may be updated. Later corrections or additions receive new releases in this same repository. Keep public HTML basenames stable. Dedicated inverter and DC/DC laboratories are planned for a future collection version.
-
-For each later release, use **New version** on [this Zenodo record](https://zenodo.org/records/23284179), reserve that version's DOI before freezing its package, and include it in the new citation files. Upload the identical new release ZIP to GitHub and that Zenodo version. Each published version has its own DOI; all versions share the concept DOI above. Retain previous downloads and cite their specific version DOIs when the exact materials matter.
-
-Continue using directly managed Zenodo deposits for this collection. Avoid enabling automatic GitHub-to-Zenodo archiving alongside this route, which could create duplicate records for the same release.
-
-Original explanatory text in this README uses CC BY 4.0. Original publishing/verification code uses MIT; retain its notices when reusing it.
+CC BY 4.0 covers the original explanatory text in this README. MIT covers the original verification and publishing scripts.
